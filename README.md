@@ -266,6 +266,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Ailoy](https://github.com/brekkylab/ailoy) — Open-source agent SDK that runs each agent in its own microVM sandbox, for Python, Node.js and Rust. Apache-2.0.
 - [CubeSandbox](https://github.com/TencentCloud/CubeSandbox) — Tencent Cloud's instant, concurrent, secure, and lightweight Rust-based sandbox for AI agents. Sub-second cold start with strong isolation for tool execution and code interpreters.
 - [Daytona](https://www.daytona.io/) — Secure and elastic infrastructure for running AI-generated code.
+- [devvm](https://github.com/devvmhq/devvm) — Isolated per-project Linux VM sandboxes on macOS and Linux (via Lima/QEMU) preloaded with your project's toolchain for humans or coding agents. MIT.
 - [E2B](https://github.com/e2b-dev/e2b) — Cloud sandboxes for AI agents. Secure code execution environments.
 - [forkd](https://github.com/deeplethe/forkd) — `fork()` for AI agent microVMs. Spawn 100 children in ~100ms from a warm parent, BRANCH a live VM in ~150ms. KVM-isolated with snapshot copy-on-write. Apache-2.0.
 - [GitHub Agentic Workflows](https://github.blog/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/) — AI agents running within GitHub Actions. Markdown-based workflow definitions.
@@ -285,6 +286,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [ExploitGym](https://github.com/sunblaze-ucb/exploitgym) — Large-scale benchmark built from real-world CVEs for evaluating whether AI agents can develop working exploits. From UC Berkeley's Sunblaze lab. Apache-2.0.
 - [GAIA](https://huggingface.co/gaia-benchmark) — General AI Assistants benchmark by Meta.
 - [LangTest](https://github.com/PacificAI/langtest) — Testing framework for delivering safe & effective language models.
+- [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — Parallel exploratory mobile QA running Claude Code agents across iOS Simulators and Android emulators on GitHub Actions to catch broken flows, layout, and accessibility bugs. MIT.
 - [RuLES](https://github.com/normster/llm_rules) — Benchmark for evaluating rule-following in language models.
 - [SWE-bench](https://www.swebench.com/) — Benchmark for software engineering agents.
 - [ToolBench](https://github.com/OpenBMB/ToolBench) — Benchmark for tool-use capabilities.
@@ -308,6 +310,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [PromptInject](https://github.com/agencyenterprise/PromptInject) — Framework for quantitative analysis of LLM robustness to prompt attacks (NeurIPS '22 Best Paper).
 - [repo-forensics](https://github.com/alexgreensh/repo-forensics) — Offline security scanner for AI-agent repos, skills, plugins, and MCP servers.
 - [Safe RLHF](https://github.com/PKU-Alignment/safe-rlhf) — Constrained value alignment via safe reinforcement learning from human feedback.
+- [safeagents](https://github.com/huggingface/safeagents) — Hugging Face's local proxy between coding agents and model APIs that inspects every tool call before execution and blocks risky actions. Apache-2.0.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) — NVIDIA's security scanner for agent skills: answers whether a skill is safe to install before you install it. 71 vulnerability patterns across 17 categories (prompt injection, data exfiltration, supply chain, MCP tool poisoning), static plus optional LLM semantic analysis, live OSV.dev CVE lookups, and terminal/JSON/Markdown/SARIF reports. Part of the NVIDIA Verified Skills pipeline. Apache-2.0.
 
 ## Research Papers
