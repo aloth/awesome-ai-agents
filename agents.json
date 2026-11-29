@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 275,
+  "entry_count": 278,
   "removed_count": 5,
   "categories": [
     {
@@ -2047,6 +2047,15 @@
       ]
     },
     {
+      "name": "devvm",
+      "url": "https://github.com/devvmhq/devvm",
+      "description": "Isolated per-project Linux VM sandboxes on macOS and Linux (via Lima/QEMU) preloaded with your project's toolchain for humans or coding agents. MIT.",
+      "description_markdown": "Isolated per-project Linux VM sandboxes on macOS and Linux (via Lima/QEMU) preloaded with your project's toolchain for humans or coding agents. MIT.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Sandboxing & Execution",
+      "added": "2026-11-29"
+    },
+    {
       "name": "E2B",
       "url": "https://github.com/e2b-dev/e2b",
       "description": "Cloud sandboxes for AI agents. Secure code execution environments.",
@@ -2198,6 +2207,15 @@
       "previous_urls": [
         "https://github.com/Pacific-AI-Corp/langtest"
       ]
+    },
+    {
+      "name": "mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "Parallel exploratory mobile QA running Claude Code agents across iOS Simulators and Android emulators on GitHub Actions to catch broken flows, layout, and accessibility bugs. MIT.",
+      "description_markdown": "Parallel exploratory mobile QA running Claude Code agents across iOS Simulators and Android emulators on GitHub Actions to catch broken flows, layout, and accessibility bugs. MIT.",
+      "category": "Evaluation & Testing",
+      "subcategory": null,
+      "added": "2026-11-29"
     },
     {
       "name": "RuLES",
@@ -2381,6 +2399,15 @@
       "category": "Safety & Governance",
       "subcategory": null,
       "added": "2026-02-18"
+    },
+    {
+      "name": "safeagents",
+      "url": "https://github.com/huggingface/safeagents",
+      "description": "Hugging Face's local proxy between coding agents and model APIs that inspects every tool call before execution and blocks risky actions. Apache-2.0.",
+      "description_markdown": "Hugging Face's local proxy between coding agents and model APIs that inspects every tool call before execution and blocks risky actions. Apache-2.0.",
+      "category": "Safety & Governance",
+      "subcategory": null,
+      "added": "2026-11-29"
     },
     {
       "name": "SkillSpector",
