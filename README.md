@@ -294,6 +294,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [ToolEmu](https://github.com/ryoungj/ToolEmu) — LM-based emulation framework for identifying risks of agents with tool use (ICLR '24).
 - [UQLM](https://github.com/cvs-health/uqlm) — Uncertainty quantification for LLMs. UQ-based hallucination detection.
 
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) — MIT-licensed whiteboard lesson player and maintainer-published benchmark for model-generated explanations and diagrams.
 ## Safety & Governance
 
 - [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) — Microsoft's runtime governance infrastructure for AI agents. Deterministic policy enforcement, zero-trust identity, execution sandboxing, and SRE. Covers all 10 OWASP Agentic Top 10 risks across Python, TypeScript, .NET, Rust, and Go.
