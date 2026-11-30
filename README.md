@@ -47,7 +47,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Harmonist](https://github.com/GammaLabTechnologies/harmonist) — Portable AI agent orchestration with mechanical protocol enforcement. 186 agents, zero runtime dependencies.
 - [LangGraph](https://github.com/langchain-ai/langgraph) — Stateful agent workflows as graphs. Part of the LangChain ecosystem.
 - [LightAgent](https://github.com/wanxingai/LightAgent) — Lightweight Python agent framework with tools, memory, MCP/SSE, Skills, workflows, and LightSwarm.
-- [LumiBot](https://github.com/Lumiwealth/lumibot) — Python framework for AI trading agents: research agents hand findings to one trading agent, with
+- [LumiBot](https://github.com/Lumiwealth/lumibot) — Python framework for AI trading agents where research agents hand findings to one trading agent across backtests and live trading on 12 brokers.
 - [Markus](https://github.com/markus-global/markus) — Open-source AI workforce platform for building and running teams of AI agents.
 - [Mastra](https://github.com/mastra-ai/mastra) — TypeScript-first AI agent framework with workflows, RAG, and integrations.
 - [MetaGPT](https://github.com/FoundationAgents/MetaGPT) — Multi-agent framework that mimics a software company with roles (PM, architect, engineer).
@@ -155,7 +155,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 ## Platforms & Low-Code
 
 - [Activepieces](https://github.com/activepieces/activepieces) — Open-source AI workflow automation with 400+ MCP servers for agents.
-- [Agent Barn](https://github.com/aai-labs/agent-barn) — Open-source (Apache-2.0) control plane for AI agents: teams talk to agents in Slack, Teams, Telegram
+- [Agent Barn](https://github.com/aai-labs/agent-barn) — Open-source (Apache-2.0) control plane for AI agents on Kubernetes, connecting teams via Slack, Teams, Telegram, Discord, or email with full audit and cost tracking.
 - [Amazon Bedrock Agents](https://aws.amazon.com/bedrock/agents/) — AWS managed agent service.
 - [Anthropic Claude + Tool Use](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) — Claude's function calling and agent capabilities.
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) — All-in-one desktop & Docker AI app with built-in RAG, agents, and MCP.

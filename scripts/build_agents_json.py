@@ -33,6 +33,13 @@ HOMEPAGE = "https://aloth.github.io/awesome-ai-agents/"
 SKIPPED_SECTIONS = {"Contents", "License"}
 # Sections whose items are plain text examples rather than linked entries.
 TEXT_ONLY_SECTIONS = {"Use Cases & Case Studies"}
+# Categories that keep their own ordering instead of alphabetical order.
+UNSORTED_CATEGORIES = {"Research Papers", "Community"}
+# Trailing words that indicate an entry description was cut off mid-sentence.
+DANGLING_END_WORDS = re.compile(
+    r"\b(?:and|or|the|a|an|with|for|of|to|in|on|by|from|that|which|as|at|into|via)$",
+    re.IGNORECASE,
+)
 
 SEPARATOR = " \u2014 "  # the list format: "- [Name](URL) <em dash> Description"
 ENTRY = re.compile(
@@ -92,13 +99,19 @@ def parse(readme_text):
             errors.append(f"README.md:{number}: the link must start with https://")
 
         description_md = match.group("desc").strip()
+        description_plain = plain(description_md)
+        if description_md.count("[") != description_md.count("]") or description_md.count("(") != description_md.count(")"):
+            errors.append(f"README.md:{number}: unbalanced brackets or parentheses in description")
+        if DANGLING_END_WORDS.search(description_plain):
+            errors.append(f"README.md:{number}: description appears truncated (ends with '{description_plain.split()[-1]}')")
         entry = {
             "name": match.group("name").strip(),
             "url": url,
-            "description": plain(description_md),
+            "description": description_plain,
             "description_markdown": description_md,
             "category": category,
             "subcategory": subcategory,
+            "_line": number,
         }
         if match.group("year"):
             entry["year"] = int(match.group("year"))
@@ -110,6 +123,21 @@ def parse(readme_text):
         if key in seen:
             errors.append(f"duplicate link: '{entry['name']}' and '{seen[key]}' both point to {entry['url']}")
         seen[key] = entry["name"]
+
+    last_in_section = {}
+    for entry in entries:
+        if entry["category"] in UNSORTED_CATEGORIES:
+            continue
+        sec = (entry["category"], entry["subcategory"])
+        prev = last_in_section.get(sec)
+        if prev and entry["name"].lower() < prev["name"].lower():
+            errors.append(
+                f"README.md:{entry['_line']}: '{entry['name']}' is out of alphabetical order (should come before '{prev['name']}')"
+            )
+        last_in_section[sec] = entry
+
+    for entry in entries:
+        entry.pop("_line", None)
 
     categories = [c for c in categories if any(e["category"] == c["name"] for e in entries)]
     return entries, categories, errors
