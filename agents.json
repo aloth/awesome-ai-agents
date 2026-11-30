@@ -306,8 +306,8 @@
     {
       "name": "LumiBot",
       "url": "https://github.com/Lumiwealth/lumibot",
-      "description": "Python framework for AI trading agents: research agents hand findings to one trading agent, with",
-      "description_markdown": "Python framework for AI trading agents: research agents hand findings to one trading agent, with",
+      "description": "Python framework for AI trading agents where research agents hand findings to one trading agent across backtests and live trading on 12 brokers.",
+      "description_markdown": "Python framework for AI trading agents where research agents hand findings to one trading agent across backtests and live trading on 12 brokers.",
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-10-25"
@@ -1188,8 +1188,8 @@
     {
       "name": "Agent Barn",
       "url": "https://github.com/aai-labs/agent-barn",
-      "description": "Open-source (Apache-2.0) control plane for AI agents: teams talk to agents in Slack, Teams, Telegram",
-      "description_markdown": "Open-source (Apache-2.0) control plane for AI agents: teams talk to agents in Slack, Teams, Telegram",
+      "description": "Open-source (Apache-2.0) control plane for AI agents on Kubernetes, connecting teams via Slack, Teams, Telegram, Discord, or email with full audit and cost tracking.",
+      "description_markdown": "Open-source (Apache-2.0) control plane for AI agents on Kubernetes, connecting teams via Slack, Teams, Telegram, Discord, or email with full audit and cost tracking.",
       "category": "Platforms & Low-Code",
       "subcategory": null,
       "added": "2026-10-15"
