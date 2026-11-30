@@ -30,6 +30,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+          ssh-key: ${{ secrets.BOT_PUSH_DEPLOY_KEY }}
 
       - name: Version
         id: version

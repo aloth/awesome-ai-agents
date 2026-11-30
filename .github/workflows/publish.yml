@@ -27,6 +27,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0  # "added" and "removed_entries" come from the README.md history
+          ssh-key: ${{ secrets.BOT_PUSH_DEPLOY_KEY }}
 
       - name: Generate agents.json from README.md
         run: python3 scripts/build_agents_json.py --github
