@@ -1,4 +1,4 @@
-# Awesome AI Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# <img src="docs/assets/logo.svg" alt="" width="34" align="absmiddle"> Awesome AI Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24043107.svg)](https://doi.org/10.5281/zenodo.24043107)
@@ -383,6 +383,8 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+Project name and brand assets: [All Rights Reserved](docs/assets/LICENSE.md).
 
 ---
 

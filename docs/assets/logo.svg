@@ -1,0 +1,14 @@
+<!-- Copyright (c) 2026 Alexander Loth. All Rights Reserved. See LICENSE.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="aaa-bg" x1="8" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#aaa-bg)"/>
+  <path d="M22 17L24.5 23.5L31 26L24.5 28.5L22 35L19.5 28.5L13 26L19.5 23.5L22 17Z" fill="#fef08a"/>
+  <rect x="34" y="21" width="16" height="4" rx="2" fill="#ffffff"/>
+  <rect x="34" y="30" width="14" height="4" rx="2" fill="#ffffff" fill-opacity="0.88"/>
+  <rect x="18" y="40" width="32" height="4" rx="2" fill="#fed7aa"/>
+</svg>

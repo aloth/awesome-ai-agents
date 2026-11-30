@@ -157,6 +157,8 @@ def main():
     shutil.copy(DATA, out / "agents.json")
     for name in ("social-preview.jpg", "robots.txt"):
         shutil.copy(DOCS / name, out / name)
+    if (DOCS / "assets").is_dir():
+        shutil.copytree(DOCS / "assets", out / "assets")
     sitemap = (DOCS / "sitemap.xml").read_text(encoding="utf-8").replace("{{UPDATED}}", today)
     (out / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
