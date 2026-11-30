@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 278,
+  "entry_count": 281,
   "removed_count": 5,
   "categories": [
     {
@@ -185,6 +185,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-02-18"
+    },
+    {
+      "name": "Alook",
+      "url": "https://github.com/alookai/alook",
+      "description": "Open-source group chat where people and coding agents collaborate in shared rooms.",
+      "description_markdown": "Open-source group chat where people and coding agents collaborate in shared rooms.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-11-30"
     },
     {
       "name": "AutoGen",
@@ -982,6 +991,15 @@
       "added": "2026-10-04"
     },
     {
+      "name": "Off Grid AI Desktop",
+      "url": "https://github.com/off-grid-ai/OGAD",
+      "description": "On-device personal AI assistant for macOS, Windows and Linux that chats with local models, calls MCP tools and serves an OpenAI-compatible API. AGPL-3.0.",
+      "description_markdown": "On-device personal AI assistant for macOS, Windows and Linux that chats with local models, calls MCP tools and serves an OpenAI-compatible API. AGPL-3.0.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Personal AI Agents",
+      "added": "2026-11-30"
+    },
+    {
       "name": "OneBox",
       "url": "https://github.com/wangzhishou/OneBox",
       "description": "Open-source Android personal AI agent driving 90+ in-app tools via natural language. Apache-2.0.",
@@ -1673,6 +1691,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-10-10"
+    },
+    {
+      "name": "ViralForge",
+      "url": "https://github.com/fendouai/ViralForge",
+      "description": "Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.",
+      "description_markdown": "Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-11-29"
     },
     {
       "name": "Xquik",
