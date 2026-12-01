@@ -355,6 +355,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Microsoft: Build AI Agents with Azure AI Foundry](https://learn.microsoft.com/training/) — Official Microsoft Learn path.
 - [Microsoft: MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) — Curriculum for Model Context Protocol with cross-language examples.
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) — Comprehensive guides for prompt engineering, RAG, and AI agents.
+- [Wovi AI Agent Failure Lab](https://wovi.world/lab) — Four free zero-login interactive browser labs demonstrating reward hacking, soft-penalty collapse, HITL escalation, and eval slice blindspots.
 
 ## Use Cases & Case Studies
 
