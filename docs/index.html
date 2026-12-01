@@ -40,9 +40,12 @@ a{color:inherit}
 .hero h1{font-size:44px;line-height:1.1;letter-spacing:-1px;margin-bottom:14px}
 .hero h1 span{color:var(--accent)}
 .lead{font-size:19px;color:var(--muted);max-width:680px;margin:0 auto 24px}
-.stats{color:var(--muted);font-size:14px;margin-bottom:22px}
-.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:15px;padding:12px 24px;border-radius:12px;text-decoration:none;margin:4px}
-.btn.alt{background:var(--accent)}
+.stats{color:var(--muted);font-size:14px;margin-bottom:22px;text-wrap:balance}
+.hero-cta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:var(--ink);border:1.5px solid #d4d4df;font-weight:700;font-size:15px;padding:11px 22px;border-radius:12px;text-decoration:none;transition:border-color .15s,transform .15s}
+.btn:hover{border-color:var(--ink);transform:translateY(-1px)}
+.btn.alt{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 4px 14px rgba(234,88,12,0.24)}
+.btn.alt:hover{border-color:#c2410c;background:#c2410c}
 .tools{position:sticky;top:0;z-index:5;background:rgba(247,247,250,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:14px 0}
 #q{width:100%;font-size:17px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;outline:none}
 #q:focus{border-color:var(--accent)}
@@ -71,7 +74,7 @@ a{color:inherit}
 .empty{padding:40px 0;text-align:center;color:var(--muted)}
 footer{margin:60px 0 40px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
 footer a{color:var(--ink)}
-@media(max-width:600px){.hero{padding-top:40px}.hero h1{font-size:34px}.entries{grid-template-columns:1fr}}
+@media(max-width:600px){.hero{padding-top:40px}.hero h1{font-size:34px}.hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:340px;margin:0 auto}.hero-cta .btn{padding:11px 12px;font-size:14px}.hero-cta .btn.alt{grid-column:1/-1}.entries{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -79,10 +82,12 @@ footer a{color:var(--ink)}
 <img src="assets/logo.svg" alt="Awesome AI Agents logo" class="hero-logo" width="64" height="64">
 <h1>Awesome <span>AI Agents</span></h1>
 <p class="lead">A curated list of AI agent frameworks, coding agents, agent infrastructure, evaluation and safety tools, and research papers.</p>
-<p class="stats">{{ENTRY_COUNT}} entries in {{CATEGORY_COUNT}} categories &middot; updated {{UPDATED}} &middot; CC0</p>
-<a class="btn" href="https://github.com/aloth/awesome-ai-agents">View on GitHub</a>
+<p class="stats">{{ENTRY_COUNT}} entries in {{CATEGORY_COUNT}} categories &middot; updated {{UPDATED}}&nbsp;&middot;&nbsp;CC0</p>
+<div class="hero-cta">
 <a class="btn alt" href="https://github.com/aloth/awesome-ai-agents/blob/main/CONTRIBUTING.md">Suggest a project</a>
+<a class="btn" href="https://github.com/aloth/awesome-ai-agents">View on GitHub</a>
 <a class="btn" href="agents.json">Download JSON</a>
+</div>
 </header>
 
 <div class="tools">

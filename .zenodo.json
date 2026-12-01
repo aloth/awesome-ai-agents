@@ -1,0 +1,20 @@
+{
+  "title": "Awesome AI Agents",
+  "description": "A curated list of AI agent frameworks, tools, platforms, research papers and resources.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-zero",
+  "creators": [
+    {
+      "name": "Loth, Alexander",
+      "orcid": "0009-0003-9327-6865"
+    }
+  ],
+  "keywords": [
+    "ai-agents",
+    "awesome-list",
+    "llm",
+    "multi-agent-systems",
+    "model-context-protocol"
+  ]
+}

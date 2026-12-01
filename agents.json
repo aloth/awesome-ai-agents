@@ -12,8 +12,8 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 281,
-  "removed_count": 5,
+  "entry_count": 279,
+  "removed_count": 7,
   "categories": [
     {
       "name": "Frameworks & Libraries",
@@ -194,15 +194,6 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-11-30"
-    },
-    {
-      "name": "AutoGen",
-      "url": "https://github.com/microsoft/autogen",
-      "description": "Microsoft's multi-agent conversation framework. Supports complex agent topologies.",
-      "description_markdown": "Microsoft's multi-agent conversation framework. Supports complex agent topologies.",
-      "category": "Frameworks & Libraries",
-      "subcategory": "Multi-Agent Orchestration",
-      "added": "2026-02-18"
     },
     {
       "name": "CAMEL",
@@ -806,14 +797,15 @@
     },
     {
       "name": "OpenBitFun",
-      "url": "https://github.com/GCWing/OpenBitFun",
+      "url": "https://github.com/openBitFun/OpenBitFun",
       "description": "Cross-platform desktop agent for coding, Git, browser, terminal, and remote workspaces.",
       "description_markdown": "Cross-platform desktop agent for coding, Git, browser, terminal, and remote workspaces.",
       "category": "Frameworks & Libraries",
       "subcategory": "Code Agents",
       "added": "2026-08-12",
       "previous_urls": [
-        "https://github.com/GCWing/BitFun"
+        "https://github.com/GCWing/BitFun",
+        "https://github.com/GCWing/OpenBitFun"
       ]
     },
     {
@@ -1127,15 +1119,6 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Browser Agents",
       "added": "2026-02-27"
-    },
-    {
-      "name": "UI-TARS Desktop",
-      "url": "https://github.com/bytedance/UI-TARS-desktop",
-      "description": "ByteDance's multimodal AI agent stack for desktop automation.",
-      "description_markdown": "ByteDance's multimodal AI agent stack for desktop automation.",
-      "category": "Frameworks & Libraries",
-      "subcategory": "Browser Agents",
-      "added": "2026-02-18"
     },
     {
       "name": "autoresearch",
@@ -2787,6 +2770,24 @@
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-02-18",
       "removed": "2026-11-07"
+    },
+    {
+      "name": "AutoGen",
+      "url": "https://github.com/microsoft/autogen",
+      "description": "Microsoft's multi-agent conversation framework. Supports complex agent topologies.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-02-18",
+      "removed": "2026-12-01"
+    },
+    {
+      "name": "UI-TARS Desktop",
+      "url": "https://github.com/bytedance/UI-TARS-desktop",
+      "description": "ByteDance's multimodal AI agent stack for desktop automation.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Browser Agents",
+      "added": "2026-02-18",
+      "removed": "2026-12-01"
     }
   ]
 }

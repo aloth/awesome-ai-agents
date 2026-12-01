@@ -7,7 +7,7 @@
 
 AI Agents are autonomous systems that use LLMs to reason, plan, and take actions. This list tracks the rapidly evolving ecosystem.
 
-**Contributing:** Want to add a project? [Open a suggestion](https://github.com/aloth/awesome-ai-agents/issues/new?template=add-project.yml) or [submit a PR](CONTRIBUTING.md) directly.
+**Searchable directory:** [aloth.github.io/awesome-ai-agents](https://aloth.github.io/awesome-ai-agents/) · **Contributing:** Want to add a project? [Open a suggestion](https://github.com/aloth/awesome-ai-agents/issues/new?template=add-project.yml) or [submit a PR](CONTRIBUTING.md) directly.
 
 ---
 
@@ -35,7 +35,6 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [AgentScope](https://github.com/agentscope-ai/agentscope) — Alibaba's production-ready agent framework with essential abstractions, built-in fine-tuning support, and a visual drag-and-drop interface.
 - [Agno](https://github.com/agno-agi/agno) — Programming language for agentic software. Build and manage multi-agent systems at scale.
 - [Alook](https://github.com/alookai/alook) — Open-source group chat where people and coding agents collaborate in shared rooms.
-- [AutoGen](https://github.com/microsoft/autogen) — Microsoft's multi-agent conversation framework. Supports complex agent topologies.
 - [CAMEL](https://github.com/camel-ai/camel) — Communicative agents for role-playing and multi-agent cooperation. First LLM multi-agent framework.
 - [CopilotKit](https://github.com/CopilotKit/CopilotKit) — Frontend stack for building agent-powered apps with Generative UI. React, Angular, and mobile support; creators of the AG-UI Protocol (adopted by Google, LangChain, AWS, Microsoft, Mastra, and PydanticAI). MIT.
 - [CrewAI](https://github.com/crewAIInc/crewAI) — Role-based multi-agent framework. Agents with roles, goals, and backstories.
@@ -106,7 +105,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Octomind](https://github.com/muvon/octomind) — Open-source CLI coding agent with multiple model providers, MCP tools, and background execution.
 - [OMK](https://github.com/dmae97/omk) — Open-source multi-agent coding CLI; switch models mid-session, finish goals when tests pass.
 - [Open SWE](https://github.com/langchain-ai/open-swe) — LangChain's open-source async cloud coding agent. Connects to GitHub repos, delegates tasks from issues via Slack or Linear.
-- [OpenBitFun](https://github.com/GCWing/OpenBitFun) — Cross-platform desktop agent for coding, Git, browser, terminal, and remote workspaces.
+- [OpenBitFun](https://github.com/openBitFun/OpenBitFun) — Cross-platform desktop agent for coding, Git, browser, terminal, and remote workspaces.
 - [OpenClacky](https://github.com/clacky-ai/openclacky) — Token-efficient open-source AI coding agent with prompt caching, 16 core tools, and skill extensions. MIT.
 - [OpenCode](https://github.com/anomalyco/opencode) — Open-source AI coding agent. Works in terminal, IDE, or desktop with any LLM.
 - [OpenHands](https://github.com/OpenHands/OpenHands) — AI software development agent (formerly OpenDevin).
@@ -144,7 +143,6 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Moli](https://github.com/lexmount/moli) — Production-ready headless browser for AI agents, built in Rust. On-demand layout and rendering keep a full browser runtime at a light resource footprint; drive it via CLI, CDP, WebDriver Classic, or WebDriver BiDi on Linux, macOS, and Windows. Apache-2.0.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Microsoft's MCP server for browser automation with Playwright.
 - [Stagehand](https://github.com/browserbase/stagehand) — AI-powered browser automation framework by Browserbase.
-- [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) — ByteDance's multimodal AI agent stack for desktop automation.
 
 ### Research Agents
 - [autoresearch](https://github.com/karpathy/autoresearch) — Andrej Karpathy's open-source framework for running AI agents that autonomously conduct research on single-GPU model training experiments overnight.
