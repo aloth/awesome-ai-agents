@@ -185,6 +185,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — GitHub's official MCP server for AI agents.
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — Anthropic's standard for connecting AI to tools and data.
 - [OpenAI Function Calling](https://platform.openai.com/docs/guides/function-calling) — De facto standard for LLM tool use.
+- [Present of AI MCP](https://presentofai.com/mcp) - Free, keyless remote MCP server exposing 5,200+ CC BY 4.0 AI timeline events and 16,700+ daily AI job openings.
 
 
 ### Agent Skills & Tools
