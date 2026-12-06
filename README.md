@@ -150,6 +150,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous agent for deep research on any topic using any LLM.
 - [OpenResearch](https://github.com/alphaXiv/OpenResearch) — alphaXiv's local-first harness and desktop workspace that turns coding agents (Claude Code, Codex, OpenCode, Cursor, Antigravity) into research agents. Literature search across alphaXiv, bioRxiv, and PubMed; experiments on local or remote compute (SSH, Slurm, Kubernetes, Modal, Ray, Hugging Face Jobs); and a local SQL record of every experiment so agents can learn from past runs. MIT.
 - [Vane](https://github.com/ItzCrazyKns/Vane) — Formerly Perplexica. Open-source AI-powered answering engine (Perplexity alternative).
+- [SpecStream](https://specstream.ai) — Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 ## Platforms & Low-Code
 
