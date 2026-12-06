@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 279,
+  "entry_count": 282,
   "removed_count": 7,
   "categories": [
     {
@@ -662,6 +662,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Code Agents",
       "added": "2026-11-15"
+    },
+    {
+      "name": "Freehand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "Microsoft's minimalist coding agent harness giving frontier models one bash tool, self-edited context, and a cost/time meter. MIT.",
+      "description_markdown": "Microsoft's minimalist coding agent harness giving frontier models one bash tool, self-edited context, and a cost/time meter. MIT.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Code Agents",
+      "added": "2026-12-06"
     },
     {
       "name": "fx",
@@ -1410,6 +1419,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Tool Protocols",
       "added": "2026-02-18"
+    },
+    {
+      "name": "mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "OpenAI's Rust developer demo mounting MCP servers as a read-only Linux FUSE or virtio-fs filesystem with shell-runnable tools. Apache-2.0.",
+      "description_markdown": "OpenAI's Rust developer demo mounting MCP servers as a read-only Linux FUSE or virtio-fs filesystem with shell-runnable tools. Apache-2.0.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Tool Protocols",
+      "added": "2026-12-06"
     },
     {
       "name": "Model Context Protocol (MCP)",
@@ -2271,6 +2289,15 @@
       "category": "Evaluation & Testing",
       "subcategory": null,
       "added": "2026-02-18"
+    },
+    {
+      "name": "WebsiteBench",
+      "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "description": "TIGER-AI-Lab benchmark testing whether AI agents can reverse-engineer and rebuild 70 full-stack websites through browser exploration. Apache-2.0.",
+      "description_markdown": "TIGER-AI-Lab benchmark testing whether AI agents can reverse-engineer and rebuild 70 full-stack websites through browser exploration. Apache-2.0.",
+      "category": "Evaluation & Testing",
+      "subcategory": null,
+      "added": "2026-12-06"
     },
     {
       "name": "Agent Governance Toolkit",
