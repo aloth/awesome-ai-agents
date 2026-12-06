@@ -91,6 +91,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek's plugin-first, provider-agnostic agent harness ("everything is a plugin"). Inference, tools, sessions, agent loop, sandbox, and web UI are all swappable modules. Works with DeepSeek, Anthropic, OpenAI, Bedrock, Vertex, Azure, and OpenAI-compatible endpoints. MIT, developer preview.
 - [Devin](https://devin.ai/) — Cognition's autonomous software engineer. Full environment with browser, editor, and terminal.
 - [dsh-superagent](https://github.com/deepseek-ai/dsh-superagent-prototype) — DeepSeek's research prototype of a proactive coding agent for one GitHub repository, packaged for DeepSeek Harness. MIT.
+- [Freehand](https://github.com/microsoft/FreeHand) — Microsoft's minimalist coding agent harness giving frontier models one bash tool, self-edited context, and a cost/time meter. MIT.
 - [fx](https://github.com/vercel-labs/fx) — Vercel Labs' tiny native coding agent CLI written in Zig. Model-agnostic (AI Gateway, ChatGPT or Grok subscriptions, or any OpenAI-compatible endpoint such as Ollama), shell-style inline output that keeps your scrollback, one-shot `fx ask` for scripts, and embeddable via the libfx WebAssembly SDK or the Agent Client Protocol (ACP). Skills, MCP, and subagents. Apache-2.0, experimental.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) — Open-source AI agent bringing Gemini directly into your terminal.
 - [GitHub Copilot](https://github.com/features/copilot) — AI pair programmer with agent mode for multi-file edits, terminal commands, and autonomous task execution.
@@ -183,6 +184,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) — The fast, Pythonic way to build MCP servers and clients. The standard framework underlying much of the official Python MCP SDK, with auth, deployment, and testing tooling built in.
 - [Git-Native Agent Protocol (GNAP)](https://github.com/farol-team/gnap) — Serverless protocol for coordinating AI agent teams via 4 JSON files in a shared git repo (agents, tasks, runs, messages). No database, no vendor lock-in — any agent that can git push can participate. MIT.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — GitHub's official MCP server for AI agents.
+- [mcpfs](https://github.com/openai/mcpfs) — OpenAI's Rust developer demo mounting MCP servers as a read-only Linux FUSE or virtio-fs filesystem with shell-runnable tools. Apache-2.0.
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — Anthropic's standard for connecting AI to tools and data.
 - [OpenAI Function Calling](https://platform.openai.com/docs/guides/function-calling) — De facto standard for LLM tool use.
 
@@ -293,6 +295,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [ToolBench](https://github.com/OpenBMB/ToolBench) — Benchmark for tool-use capabilities.
 - [ToolEmu](https://github.com/ryoungj/ToolEmu) — LM-based emulation framework for identifying risks of agents with tool use (ICLR '24).
 - [UQLM](https://github.com/cvs-health/uqlm) — Uncertainty quantification for LLMs. UQ-based hallucination detection.
+- [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) — TIGER-AI-Lab benchmark testing whether AI agents can reverse-engineer and rebuild 70 full-stack websites through browser exploration. Apache-2.0.
 
 ## Safety & Governance
 
