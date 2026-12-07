@@ -1566,12 +1566,15 @@
     },
     {
       "name": "Graft",
-      "url": "https://github.com/trailhq/Graft",
+      "url": "https://github.com/trailhq/Trail-Code",
       "description": "Open-source context layer that builds a code knowledge graph so coding agents read only the blast radius of a change. Nanonets reports 46% fewer tool calls, 42% token savings, and +12 points correctness against cold Claude Code. MCP server, graft grep/graft map/graft viz CLI, monorepo support, and a PR blast-radius review GitHub App. MIT.",
       "description_markdown": "Open-source context layer that builds a code knowledge graph so coding agents read only the blast radius of a change. Nanonets reports 46% fewer tool calls, 42% token savings, and +12 points correctness against cold Claude Code. MCP server, `graft grep`/`graft map`/`graft viz` CLI, monorepo support, and a PR blast-radius review GitHub App. MIT.",
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
-      "added": "2026-09-06"
+      "added": "2026-09-06",
+      "previous_urls": [
+        "https://github.com/trailhq/Graft"
+      ]
     },
     {
       "name": "Graphify",
@@ -1812,12 +1815,15 @@
     },
     {
       "name": "Hindsight",
-      "url": "https://github.com/vectorize-io/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
       "description": "Agent memory that learns: state-of-the-art memory layer for AI agents with persistent, personalized recall.",
       "description_markdown": "Agent memory that learns: state-of-the-art memory layer for AI agents with persistent, personalized recall.",
       "category": "Agent Infrastructure",
       "subcategory": "Memory & State",
-      "added": "2026-03-22"
+      "added": "2026-03-22",
+      "previous_urls": [
+        "https://github.com/vectorize-io/hindsight"
+      ]
     },
     {
       "name": "LeanCTX",
@@ -2130,12 +2136,15 @@
     },
     {
       "name": "forkd",
-      "url": "https://github.com/deeplethe/forkd",
+      "url": "https://github.com/deeplethe/sandstorm",
       "description": "fork() for AI agent microVMs. Spawn 100 children in ~100ms from a warm parent, BRANCH a live VM in ~150ms. KVM-isolated with snapshot copy-on-write. Apache-2.0.",
       "description_markdown": "`fork()` for AI agent microVMs. Spawn 100 children in ~100ms from a warm parent, BRANCH a live VM in ~150ms. KVM-isolated with snapshot copy-on-write. Apache-2.0.",
       "category": "Agent Infrastructure",
       "subcategory": "Sandboxing & Execution",
-      "added": "2026-05-24"
+      "added": "2026-05-24",
+      "previous_urls": [
+        "https://github.com/deeplethe/forkd"
+      ]
     },
     {
       "name": "GitHub Agentic Workflows",
@@ -2187,12 +2196,15 @@
     },
     {
       "name": "SmolVM",
-      "url": "https://github.com/CelestoAI/SmolVM",
+      "url": "https://github.com/CelestoAI/celesto",
       "description": "Open-source microVM sandbox infrastructure for code execution, browser use, and AI agents. macOS/Linux support, snapshotting, pause/resume, and persistent environments across turns. Apache-2.0.",
       "description_markdown": "Open-source microVM sandbox infrastructure for code execution, browser use, and AI agents. macOS/Linux support, snapshotting, pause/resume, and persistent environments across turns. Apache-2.0.",
       "category": "Agent Infrastructure",
       "subcategory": "Sandboxing & Execution",
-      "added": "2026-05-03"
+      "added": "2026-05-03",
+      "previous_urls": [
+        "https://github.com/CelestoAI/SmolVM"
+      ]
     },
     {
       "name": "SPACE",
