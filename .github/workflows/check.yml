@@ -29,3 +29,32 @@ jobs:
             echo "::error file=agents.json::agents.json is generated from README.md after merge. Please revert your changes to agents.json and edit README.md only."
             exit 1
           fi
+
+      - name: Warn on long added descriptions (>25 words)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess
+          base = os.environ["BASE_SHA"]
+          diff = subprocess.check_output(
+              ["git", "diff", "-U0", base, "HEAD", "--", "README.md"], text=True
+          )
+          hunk_line = 0
+          for raw in diff.splitlines():
+              m = re.match(r"^@@ -\d+(?:,\d+)? \+(\d+)(?:,\d+)? @@", raw)
+              if m:
+                  hunk_line = int(m.group(1))
+                  continue
+              if raw.startswith("+") and not raw.startswith("+++"):
+                  line = raw[1:]
+                  em = re.match(r"^- \[([^\]]+)\]\(([^)\s]+)\)(?: \(\d{4}\))? \u2014 (.+)$", line)
+                  if em:
+                      name, desc = em.group(1), em.group(3).strip()
+                      words = len(desc.split())
+                      if words > 25:
+                          print(
+                              f"::warning file=README.md,line={hunk_line}::Description for '{name}' has {words} words (CONTRIBUTING.md asks for one sentence, ideally under 25 words)."
+                          )
+                  hunk_line += 1
+          PY

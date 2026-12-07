@@ -42,7 +42,23 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add agents.json
           git commit -m "Regenerate agents.json from README.md"
-          git push
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt); rebasing on origin/main and regenerating agents.json"
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/build_agents_json.py --github
+            if git diff --quiet -- agents.json; then
+              echo "agents.json already up to date after rebase"
+              exit 0
+            fi
+            git add agents.json
+            git commit -m "Regenerate agents.json from README.md"
+          done
+          echo "::error::Failed to push agents.json after 3 attempts"
+          exit 1
 
   build:
     needs: data
