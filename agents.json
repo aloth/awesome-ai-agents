@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 282,
+  "entry_count": 287,
   "removed_count": 7,
   "categories": [
     {
@@ -295,6 +295,15 @@
       "added": "2026-08-02"
     },
     {
+      "name": "Locus",
+      "url": "https://github.com/oracle/locus",
+      "description": "Oracle's Python SDK for multi-agent workflows (graph, swarm, handoff, A2A), where every consequential tool call passes a policy gate first.",
+      "description_markdown": "Oracle's Python SDK for multi-agent workflows (graph, swarm, handoff, A2A), where every consequential tool call passes a policy gate first.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-07"
+    },
+    {
       "name": "LumiBot",
       "url": "https://github.com/Lumiwealth/lumibot",
       "description": "Python framework for AI trading agents where research agents hand findings to one trading agent across backtests and live trading on 12 brokers.",
@@ -431,6 +440,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-03-29"
+    },
+    {
+      "name": "Seira",
+      "url": "https://github.com/seira-bot/seira",
+      "description": "Open-source desktop app that runs Claude Code, Codex, Gemini and other AI engines as one team of bots, with approval before risky steps.",
+      "description_markdown": "Open-source desktop app that runs Claude Code, Codex, Gemini and other AI engines as one team of bots, with approval before risky steps.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-07"
     },
     {
       "name": "Semantic Kernel",
@@ -1529,6 +1547,15 @@
       "added": "2026-11-15"
     },
     {
+      "name": "Folio",
+      "url": "https://github.com/evergreen-it-dev/folio",
+      "description": "Self-hosted team wiki with pages as plain Markdown files in Git and a built-in MCP server for Claude Code, Codex, and Cursor. MIT.",
+      "description_markdown": "Self-hosted team wiki with pages as plain Markdown files in Git and a built-in MCP server for Claude Code, Codex, and Cursor. MIT.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-07"
+    },
+    {
       "name": "Google Agents CLI",
       "url": "https://github.com/google/agents-cli",
       "description": "CLI and skill pack that turns any coding assistant (Claude Code, Codex, Gemini CLI, Cursor) into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
@@ -1674,6 +1701,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-08-28"
+    },
+    {
+      "name": "SerpApi MCP Server",
+      "url": "https://github.com/serpapi/serpapi-mcp",
+      "description": "Official MCP server that gives AI agents live Google, Bing, YouTube, Amazon and other search results, plus individual web page extraction.",
+      "description_markdown": "Official MCP server that gives AI agents live Google, Bing, YouTube, Amazon and other search results, plus individual web page extraction.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-07"
     },
     {
       "name": "Superpowers",
@@ -2594,6 +2630,15 @@
       "subcategory": "Safety & Evaluation",
       "year": 2023,
       "added": "2026-02-18"
+    },
+    {
+      "name": "AgentLeak",
+      "url": "https://arxiv.org/abs/2602.11510v3",
+      "description": "IEEE Access (2026) benchmark paper evaluating privacy leakage through final outputs and internal coordination channels in multi-agent LLM systems.",
+      "description_markdown": "IEEE Access (2026) benchmark paper evaluating privacy leakage through final outputs and internal coordination channels in multi-agent LLM systems.",
+      "category": "Research Papers",
+      "subcategory": "Safety & Evaluation",
+      "added": "2026-12-07"
     },
     {
       "name": "InjectAgent",
