@@ -62,6 +62,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [QM](https://github.com/yc-software/qm) — Y Combinator's open-source multiplayer agent harness for companies. Personal and shared scopes, Slack + web UI, org-level policy/security posture, shared skills, crons, and durable sandboxes. Pluggable coding loops (Pi, OpenCode, Codex, Claude Code). MIT.
 - [Raven](https://github.com/EverMind-AI/Raven) — Harness of harnesses: plans tasks as DAGs and delegates them to built-in and third-party agents.
 - [Ruflo](https://github.com/ruvnet/ruflo) — Agent orchestration platform optimized for Claude. Features self-learning swarms, distributed intelligence, RAG integration, and native Claude Code/Codex integration. Formerly claude-flow.
+- [Seira](https://github.com/seira-bot/seira) — Open-source desktop app that runs Claude Code, Codex, Gemini and other AI engines as one team of bots, with approval before risky steps.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) — Microsoft's SDK for AI orchestration. Plugins, planners, and memory.
 - [Sno Station](https://github.com/sno-ai/sno-station) — Runs Codex, Claude Code, Cursor and OpenClaw as one team: handoff at usage limits, cross-review.
 - [SoduWork](https://github.com/mdiri-ai/SoduWork) — Self-hosted multi-harness engine for teams: one agent harness (Pi, OpenCode, Codex, Qwen Code) does the work, another reviews it against acceptance criteria. MIT.
