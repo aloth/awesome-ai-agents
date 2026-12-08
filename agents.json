@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 287,
+  "entry_count": 288,
   "removed_count": 7,
   "categories": [
     {
@@ -140,6 +140,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-11-24"
+    },
+    {
+      "name": "Aeon",
+      "url": "https://github.com/aeonfun/aeon",
+      "description": "Multiply yourself ⭐ Give every idea its own swarm, 24/7. Outwork any company.",
+      "description_markdown": "Multiply yourself ⭐ Give every idea its own swarm, 24/7. Outwork any company.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-08"
     },
     {
       "name": "AG2",
