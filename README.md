@@ -158,6 +158,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 
 - [Activepieces](https://github.com/activepieces/activepieces) — Open-source AI workflow automation with 400+ MCP servers for agents.
 - [Agent Barn](https://github.com/aai-labs/agent-barn) — Open-source (Apache-2.0) control plane for AI agents on Kubernetes, connecting teams via Slack, Teams, Telegram, Discord, or email with full audit and cost tracking.
+- [AIHuntList](https://aihuntlist.com/) — Free AI product discovery platform. Browse AI tools by category, tag and use case; editors review each listing for accuracy, category fit and pricing.
 - [Amazon Bedrock Agents](https://aws.amazon.com/bedrock/agents/) — AWS managed agent service.
 - [Anthropic Claude + Tool Use](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) — Claude's function calling and agent capabilities.
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) — All-in-one desktop & Docker AI app with built-in RAG, agents, and MCP.
