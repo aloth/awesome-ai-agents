@@ -304,6 +304,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 
 ## Safety & Governance
 
+- [adk-ifc-guard](https://github.com/Nikhilbharti284/adk-ifc-guard) — Zero-dependency deterministic Information-Flow Control (IFC) taint-tracking plugin for Google ADK (`pip install adk-ifc-guard`). Enforces SQLite WAL taint tracking across sub-agent handoffs, bidirectional multi-hop provenance, least-privilege tool allowlists, and HMAC-verified managed memory. MIT.
 - [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) — Microsoft's runtime governance infrastructure for AI agents. Deterministic policy enforcement, zero-trust identity, execution sandboxing, and SRE. Covers all 10 OWASP Agentic Top 10 risks across Python, TypeScript, .NET, Rust, and Go.
 - [Agentic Security](https://github.com/msoedov/agentic_security) — LLM vulnerability scanner and AI red teaming kit.
 - [Anthropic Constitutional AI](https://www.anthropic.com/index/constitutional-ai-harmlessness-from-ai-feedback) — Self-improving AI safety through constitutions.
