@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 289,
+  "entry_count": 290,
   "removed_count": 7,
   "categories": [
     {
@@ -608,6 +608,15 @@
       "previous_urls": [
         "https://github.com/paul-gauthier/aider"
       ]
+    },
+    {
+      "name": "AndCode",
+      "url": "https://github.com/yuga-hashimoto/and-code",
+      "description": "Native Android GUI for running Claude Code, OpenCode, OpenAI Codex, and Google Antigravity locally on-device without a PC.",
+      "description_markdown": "Native Android GUI for running Claude Code, OpenCode, OpenAI Codex, and Google Antigravity locally on-device without a PC.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Code Agents",
+      "added": "2026-12-10"
     },
     {
       "name": "Atomic Agent",
