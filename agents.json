@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 288,
+  "entry_count": 289,
   "removed_count": 7,
   "categories": [
     {
@@ -1368,6 +1368,15 @@
       "category": "Platforms & Low-Code",
       "subcategory": null,
       "added": "2026-09-06"
+    },
+    {
+      "name": "OpenWork",
+      "url": "https://github.com/different-ai/openwork",
+      "description": "OpenWork gives teams an open-source desktop, cloud, and CLI workplace for AI agents, shared skills, live artifacts, and MCP connectors with any model provider.",
+      "description_markdown": "OpenWork gives teams an open-source desktop, cloud, and CLI workplace for AI agents, shared skills, live artifacts, and MCP connectors with any model provider.",
+      "category": "Platforms & Low-Code",
+      "subcategory": null,
+      "added": "2026-12-10"
     },
     {
       "name": "Relevance AI",
