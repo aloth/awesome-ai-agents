@@ -195,6 +195,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 
 
 ### Agent Skills & Tools
+- [OLEG x402 Tools](https://github.com/foredstudio/oleg-x402-tools) — Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) and 366 pay-per-call Base USDC (x402 v2) APIs for AI agents covering x402 compliance probing, GitHub repo health, webhook security, DNS/TLS, SEO, and JSON Schema audits. MIT.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Addy Osmani's production-grade engineering skills for coding agents, mapped to the development lifecycle through 9 slash commands (`/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`). Skills also auto-activate by task; installs into 70+ agents via the open skills CLI. MIT.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Multi-market quantitative stock screener CLI and 14-tool read-only MCP server with no-lookahead walk-forward / T+N pattern verification. Apache-2.0.
 - [code-review-graph](https://github.com/tirth8205/code-review-graph) — Local-first code intelligence graph for MCP and CLI. Builds a persistent Tree-sitter map of the codebase so coding agents read only the "blast radius" of a change, with benchmarked ~82x median token reduction on review tasks across 30+ languages. Auto-configures Claude Code, Codex, Cursor, Gemini CLI, Kiro, and Copilot. MIT.
