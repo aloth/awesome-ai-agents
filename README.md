@@ -322,6 +322,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [repo-forensics](https://github.com/alexgreensh/repo-forensics) — Offline security scanner for AI-agent repos, skills, plugins, and MCP servers.
 - [Safe RLHF](https://github.com/PKU-Alignment/safe-rlhf) — Constrained value alignment via safe reinforcement learning from human feedback.
 - [safeagents](https://github.com/huggingface/safeagents) — Hugging Face's local proxy between coding agents and model APIs that inspects every tool call before execution and blocks risky actions. Apache-2.0.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) — Remote x402 v2 MCP security server for real-time Solana/EVM token, phishing URL, DNS takeover, npm/PyPI supply-chain, and MCP tool-poisoning audits.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) — NVIDIA's security scanner for agent skills: answers whether a skill is safe to install before you install it. 71 vulnerability patterns across 17 categories (prompt injection, data exfiltration, supply chain, MCP tool poisoning), static plus optional LLM semantic analysis, live OSV.dev CVE lookups, and terminal/JSON/Markdown/SARIF reports. Part of the NVIDIA Verified Skills pipeline. Apache-2.0.
 
 ## Research Papers
