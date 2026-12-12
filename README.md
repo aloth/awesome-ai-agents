@@ -263,6 +263,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 ### Data Extraction
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) — Open-source LLM-friendly web crawler. High-performance async crawling.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) — Turn entire websites into LLM-ready markdown or structured data.
+- [money-md-mcp-actor](https://github.com/mheci/money-md-mcp-actor) — Zero-dependency Node.js 22+ form-aware Web-to-Markdown & `llms.txt` crawler with native stdio MCP server and hard page budget caps. MIT.
 
 ### Vector Databases
 - [Azure AI Search](https://azure.microsoft.com/products/ai-services/ai-search) — Enterprise search with vector + hybrid capabilities.
