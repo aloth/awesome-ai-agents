@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 290,
+  "entry_count": 291,
   "removed_count": 7,
   "categories": [
     {
@@ -1581,6 +1581,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-12-07"
+    },
+    {
+      "name": "Free LLM API Hub",
+      "url": "https://github.com/pacocartones/free-llm-api-hub",
+      "description": "Dated, sourced dataset of free-tier LLM APIs with an MCP server that lets agents search providers, check freshness and get OpenAI-client configs.",
+      "description_markdown": "Dated, sourced dataset of free-tier LLM APIs with an MCP server that lets agents search providers, check freshness and get OpenAI-client configs.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-12"
     },
     {
       "name": "Google Agents CLI",
