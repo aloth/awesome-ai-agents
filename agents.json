@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 291,
+  "entry_count": 294,
   "removed_count": 7,
   "categories": [
     {
@@ -1622,6 +1622,15 @@
       "added": "2026-10-25"
     },
     {
+      "name": "gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Open-source review, QA, and shipping skills for Claude Code, Codex CLI, and other coding agents with destructive-command guards and evidence-backed pull requests. MIT.",
+      "description_markdown": "Open-source review, QA, and shipping skills for Claude Code, Codex CLI, and other coding agents with destructive-command guards and evidence-backed pull requests. MIT.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-13"
+    },
+    {
       "name": "NotFair",
       "url": "https://github.com/nowork-studio/notfair-plugin",
       "description": "Open-source Claude Code agent skills for SEO and paid ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.",
@@ -1740,6 +1749,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-08-28"
+    },
+    {
+      "name": "Sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "Pure-Rust headless 3D polyhedral modeling engine for AI agents with a declarative pipe language, CLI, WASM build, and MCP server. GPL-3.0.",
+      "description_markdown": "Pure-Rust headless 3D polyhedral modeling engine for AI agents with a declarative pipe language, CLI, WASM build, and MCP server. GPL-3.0.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-13"
     },
     {
       "name": "SerpApi MCP Server",
@@ -2130,6 +2148,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Sandboxing & Execution",
       "added": "2026-11-25"
+    },
+    {
+      "name": "Cloudroom",
+      "url": "https://github.com/davidondrej/cloudroom",
+      "description": "Open-source runtime that runs Claude Code, Codex, Pi, and OpenCode in isolated cloud sandboxes and teleports live sessions between macOS and the cloud. Apache-2.0.",
+      "description_markdown": "Open-source runtime that runs Claude Code, Codex, Pi, and OpenCode in isolated cloud sandboxes and teleports live sessions between macOS and the cloud. Apache-2.0.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Sandboxing & Execution",
+      "added": "2026-12-13"
     },
     {
       "name": "CubeSandbox",
