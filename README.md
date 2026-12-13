@@ -228,6 +228,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Superpowers](https://github.com/obra/superpowers) — Agentic skills framework and software development methodology for coding agents. Enforces design-before-code, tests-before-features workflows. Works with Claude Code, Codex, Gemini CLI, OpenCode, Cursor, and GitHub Copilot.
 - [Tapetide MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) — MCP server giving agents Indian stock market data for about 8,200 NSE and BSE stocks.
 - [ViralForge](https://github.com/fendouai/ViralForge) — Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.
+- [WantPrompt](https://wantprompt.com) — Agent API and remote MCP server (https://relay.wantprompt.com/mcp) for 110 free AI prompts, 13 AI tools and 16 dev utilities, with llms.txt and markdown mirrors.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) — Agent skill and MCP server for X data workflows.
 
 ### Memory & State
