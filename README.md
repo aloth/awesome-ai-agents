@@ -192,6 +192,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [mcpfs](https://github.com/openai/mcpfs) — OpenAI's Rust developer demo mounting MCP servers as a read-only Linux FUSE or virtio-fs filesystem with shell-runnable tools. Apache-2.0.
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — Anthropic's standard for connecting AI to tools and data.
 - [OpenAI Function Calling](https://platform.openai.com/docs/guides/function-calling) — De facto standard for LLM tool use.
+- [QuorumProof MCP](https://quorumproof.com/docs/) — Free read-only Streamable HTTP MCP server for deterministic DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS calculators.
 
 
 ### Agent Skills & Tools
