@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 294,
+  "entry_count": 295,
   "removed_count": 7,
   "categories": [
     {
@@ -1629,6 +1629,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-12-13"
+    },
+    {
+      "name": "HyperFrames",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "HeyGen's open-source agent skills and CLI that let coding agents write videos as HTML and render them to MP4. Apache-2.0.",
+      "description_markdown": "HeyGen's open-source agent skills and CLI that let coding agents write videos as HTML and render them to MP4. Apache-2.0.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-14"
     },
     {
       "name": "NotFair",
