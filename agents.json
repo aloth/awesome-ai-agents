@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 296,
+  "entry_count": 297,
   "removed_count": 7,
   "categories": [
     {
@@ -1647,6 +1647,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-12-14"
+    },
+    {
+      "name": "LintLang",
+      "url": "https://github.com/hermes-labs-ai/lintlang",
+      "description": "Deterministic CLI and CI linter for agent instructions, skills and MCP tool definitions that flags unbounded retries, vague tool descriptions and schema gaps.",
+      "description_markdown": "Deterministic CLI and CI linter for agent instructions, skills and MCP tool definitions that flags unbounded retries, vague tool descriptions and schema gaps.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-15"
     },
     {
       "name": "NotFair",
