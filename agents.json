@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 295,
+  "entry_count": 296,
   "removed_count": 7,
   "categories": [
     {
@@ -1509,6 +1509,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-11-26"
+    },
+    {
+      "name": "CocoIndex Code",
+      "url": "https://github.com/cocoindex-io/cocoindex-code",
+      "description": "AST-based semantic code search CLI for coding agents, with tree-sitter chunking, incremental re-indexing, local or cloud embeddings, and a skill and MCP server. Apache-2.0.",
+      "description_markdown": "AST-based semantic code search CLI for coding agents, with tree-sitter chunking, incremental re-indexing, local or cloud embeddings, and a skill and MCP server. Apache-2.0.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-15"
     },
     {
       "name": "code-review-graph",
