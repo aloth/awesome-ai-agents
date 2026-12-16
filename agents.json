@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 300,
+  "entry_count": 301,
   "removed_count": 7,
   "categories": [
     {
@@ -1767,6 +1767,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-03-07"
+    },
+    {
+      "name": "QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "description": "MCP server and CLI for comparing Python strategy backtests and inspecting the settings behind each run on a self-hosted instance.",
+      "description_markdown": "MCP server and CLI for comparing Python strategy backtests and inspecting the settings behind each run on a self-hosted instance.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-16"
     },
     {
       "name": "re_gent",
