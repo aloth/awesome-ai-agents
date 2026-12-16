@@ -289,6 +289,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Daytona](https://www.daytona.io/) — Secure and elastic infrastructure for running AI-generated code.
 - [devvm](https://github.com/devvmhq/devvm) — Isolated per-project Linux VM sandboxes on macOS and Linux (via Lima/QEMU) preloaded with your project's toolchain for humans or coding agents. MIT.
 - [E2B](https://github.com/e2b-dev/e2b) — Cloud sandboxes for AI agents. Secure code execution environments.
+- [Eased](https://eased.ai) — Private cloud Linux sandboxes for AI agents with root access, coding-agent and browser templates, sleep when idle, and an MCP server.
 - [forkd](https://github.com/deeplethe/sandstorm) — `fork()` for AI agent microVMs. Spawn 100 children in ~100ms from a warm parent, BRANCH a live VM in ~150ms. KVM-isolated with snapshot copy-on-write. Apache-2.0.
 - [GitHub Agentic Workflows](https://github.blog/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/) — AI agents running within GitHub Actions. Markdown-based workflow definitions.
 - [Mirage](https://github.com/strukto-ai/mirage) — Unified virtual filesystem for AI agents. Gives agents a consistent, sandboxed view across local, cloud, and ephemeral storage. Apache-2.0.
