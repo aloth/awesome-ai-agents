@@ -235,6 +235,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Tapetide MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) — MCP server giving agents Indian stock market data for about 8,200 NSE and BSE stocks.
 - [ViralForge](https://github.com/fendouai/ViralForge) — Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) — Agent skill and MCP server for X data workflows.
+- [SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp) — Zero-dependency Python 3.10+ stdio MCP server (MIT, Official MCP Registry & Glama Grade A) exposing 7 tools for subreddit rule catalog lookup, zero-credit order/risk previews, compliant Reddit publishing, and logged-out visibility verification.
 
 ### Memory & State
 - [agentmemory](https://github.com/rohitg00/agentmemory) — Persistent cross-session memory for coding agents (Claude Code, Codex, Copilot CLI, Cursor, Gemini CLI, OpenCode, pi, Hermes, OpenClaw, or any MCP client). Hybrid BM25 + vector + graph retrieval over local SQLite with no external database; keyless mode or free on-device embeddings; reproducible LongMemEval-S harness. Apache-2.0.
