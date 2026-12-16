@@ -281,7 +281,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Weaviate](https://github.com/weaviate/weaviate) — Open-source vector database.
 
 ### Sandboxing & Execution
-- [AgentBox](https://github.com/madarco/agentbox) — Run multiple coding agents (Claude Code, Codex, OpenCode) in parallel, each in its own sandboxed VM across local Docker, self-hosted, or cloud (Hetzner, Daytona, Vercel, E2B). Sub-1s checkpoints, per-box browser/VS Code/shells. MIT.
+- [AgentBox](https://github.com/madarco/agentbox) — Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac (Docker or VMs) or in the cloud (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B). MIT.
 - [AgentENV](https://github.com/kvcache-ai/AgentENV) — Distributed platform for running agent environments at scale. Standardized, reproducible sandboxed environments for agent execution, evaluation, and RL training workloads. MIT.
 - [Ailoy](https://github.com/brekkylab/ailoy) — Open-source agent SDK that runs each agent in its own microVM sandbox, for Python, Node.js and Rust. Apache-2.0.
 - [Cloudroom](https://github.com/davidondrej/cloudroom) — Open-source runtime that runs Claude Code, Codex, Pi, and OpenCode in isolated cloud sandboxes and teleports live sessions between macOS and the cloud. Apache-2.0.
