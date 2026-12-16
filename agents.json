@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 299,
+  "entry_count": 300,
   "removed_count": 7,
   "categories": [
     {
@@ -440,6 +440,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-10-06"
+    },
+    {
+      "name": "RocketRide",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "description": "Open source AI meta-harness for companies and pro-builders building durable AI agents at production scale.",
+      "description_markdown": "Open source AI meta-harness for companies and pro-builders building durable AI agents at production scale.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-16"
     },
     {
       "name": "Ruflo",
