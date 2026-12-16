@@ -264,6 +264,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM observability. Traces, evals, prompt management.
 - [LangSmith](https://smith.langchain.com/) — LangChain's debugging and monitoring platform.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — Records a coding-agent run below the harness and replays it offline byte-for-byte, or forks it from a checkpoint onto another model.
+- [traceroot](https://github.com/traceroot-ai/traceroot) — Open-source platform that traces agent runs, checks production traces with LLM-judge detectors, and groups repeated failures into signals.
 
 ### Data Extraction
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) — Open-source LLM-friendly web crawler. High-performance async crawling.
