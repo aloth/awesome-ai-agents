@@ -297,6 +297,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Sandbox Runtime](https://github.com/anthropics/sandbox-runtime) — Anthropic's lightweight, container-free OS-level sandboxing tool enforcing filesystem and network restrictions on arbitrary processes. Built for Claude Code, released as an open-source research preview to help the ecosystem build safer agentic systems.
 - [SmolVM](https://github.com/CelestoAI/celesto) — Open-source microVM sandbox infrastructure for code execution, browser use, and AI agents. macOS/Linux support, snapshotting, pause/resume, and persistent environments across turns. Apache-2.0.
 - [SPACE](https://github.com/perplexityai/SPACE) — Perplexity's self-hosted Sandboxed Platform for Agentic Code Execution. Runs agent and user code in isolated Firecracker microVMs behind an HTTP/SSE API, with templates, pause/suspend/wake, Kubernetes warm pools, snapshot restore, and an E2B compatibility wrapper so the E2B Python SDK works against it. Deploys locally on Kind or via a reference EKS setup. Rust, Apache-2.0, pre-1.0.
+- [TestMu Embody](https://github.com/LambdaTest/embody) — Hosted MCP server that leases agents real iPhones and Android phones, emulators, iOS Simulators, macOS VMs and Linux desktops, wiped after each lease.
 
 ## Evaluation & Testing
 
