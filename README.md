@@ -77,6 +77,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [GenericAgent](https://github.com/lsdefine/GenericAgent) — Self-evolving agent that grows its own skill tree from ~3K lines of seed code. 9 atomic tools for full system control (browser, terminal, filesystem, screen vision) with automatic skill crystallization.
 - [Haystack](https://github.com/deepset-ai/haystack) — End-to-end NLP framework with agent pipelines.
 - [Instructor](https://github.com/567-labs/instructor) — Structured output from LLMs. Essential for reliable tool use.
+- [Jiva](https://github.com/KarmaloopAI/Jiva) — CLI-first autonomous AI agent written in TypeScript. Plans and executes tasks from your terminal, with MCP server support, a built-in Skills system, and a Personas plugin framework. MIT.
 - [LangChain](https://github.com/langchain-ai/langchain) — The most popular LLM application framework. Agents, chains, tools.
 - [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) — LangChain's batteries-included, opinionated agent harness built on LangGraph. Filesystem, sub-agent spawning, todo tracking, and skills bundled in; extend or replace any piece. Model-agnostic, MIT. Also available as [Deep Agents.js](https://github.com/langchain-ai/deepagentsjs).
 - [LlamaIndex](https://github.com/run-llama/llama_index) — Data framework for LLM apps. Strong RAG and data agent support.
