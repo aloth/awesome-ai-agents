@@ -179,6 +179,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [OpenConnector](https://github.com/oomol-lab/open-connector) — Open-source connector and auth gateway for AI agents, an alternative to Pipedream and Composio. Connect user app accounts once, then expose 1,000+ providers and 10,000+ prebuilt Actions via SDK, CLI, MCP, HTTP, and OpenAPI. Self-host on Docker/Node with SQLite or Postgres, or use the hosted runtime. Apache-2.0.
 - [OpenWork](https://github.com/different-ai/openwork) — OpenWork gives teams an open-source desktop, cloud, and CLI workplace for AI agents, shared skills, live artifacts, and MCP connectors with any model provider.
 - [Relevance AI](https://relevanceai.com/) — No-code AI agent platform.
+- [Sprites](https://www.sprites.ai) — AI ads agent that makes and runs ads on Google, Meta, LinkedIn and TikTok, with every change approved by you first.
 - [Trigger.dev](https://github.com/triggerdotdev/trigger.dev) — Build and deploy fully-managed AI agents and workflows.
 - [Viglet Turing ES](https://github.com/openviglet/turing) — Open-source enterprise-search platform with RAG chat and AI agents over your own content; faceted/hybrid search on a pluggable Solr/Elasticsearch/Lucene backend. Self-hostable, Apache-2.0.
 
