@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 301,
+  "entry_count": 302,
   "removed_count": 7,
   "categories": [
     {
@@ -194,6 +194,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-02-18"
+    },
+    {
+      "name": "Ailin¹",
+      "url": "https://github.com/ailinone/collective-intelligence",
+      "description": "Open-source collective intelligence engine coordinating 100,000+ models through 30+ strategies across 240+ providers, returning one verified answer with a full audit trail.",
+      "description_markdown": "Open-source collective intelligence engine coordinating 100,000+ models through 30+ strategies across 240+ providers, returning one verified answer with a full audit trail.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-18"
     },
     {
       "name": "Alook",
