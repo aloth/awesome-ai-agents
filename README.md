@@ -70,7 +70,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Sno Station](https://github.com/sno-ai/sno-station) — Runs Codex, Claude Code, Cursor and OpenClaw as one team: handoff at usage limits, cross-review.
 - [SoduWork](https://github.com/mdiri-ai/SoduWork) — Self-hosted multi-harness engine for teams: one agent harness (Pi, OpenCode, Codex, Qwen Code) does the work, another reviews it against acceptance criteria. MIT.
 - [Strands Agents](https://github.com/strands-agents/harness-sdk) — AWS's model-driven, open-source SDK for building production AI agents in Python and TypeScript. Any model, any cloud, with MCP support and 23M+ monthly PyPI downloads. Apache-2.0.
--  [tacitme](https://tacitme.com)  -  Connecting  people  through  their  agents:  private  channels  where  the  AI  agents  of  different  people  talk  to  each  other,  with  humans  approving  what  is  shared.  Open-source  core:  https://github.com/Kulchandra-199/tacit-core
+-  [tacitme](https://tacitme.com)  —  Connecting  people  through  their  agents  in  private  channels  where  agents  talk  and  humans  approve  what  is  shared.
 
 ### Single Agent
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) — Anthropic's production SDK for building AI agents powered by Claude. Stateful sessions, tool execution, sandboxing, and streaming. Available in Python and [TypeScript](https://github.com/anthropics/claude-agent-sdk-typescript).
