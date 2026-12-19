@@ -355,6 +355,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [CAMEL](https://arxiv.org/abs/2303.17760) (2023) — Communicative agents for role-playing.
 - [MetaGPT](https://arxiv.org/abs/2308.00352) (2023) — Multi-agent collaboration mimicking software companies.
 - [ChatDev](https://arxiv.org/abs/2307.07924) (2023) — Agents collaborating in a virtual software company.
+- [NeuroMAS](https://arxiv.org/abs/2605.16757) (2026) — Trainable network of role-free LLM agents whose LoRA adapters are trained jointly with REINFORCE from one shared terminal reward.
 - [PaperOrchestra](https://arxiv.org/abs/2604.05018) (2026) — Google's multi-agent framework for automated AI research paper writing, converting unstructured pre-writing materials into submission-ready papers.
 
 ### Safety & Evaluation
