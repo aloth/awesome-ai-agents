@@ -305,6 +305,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [AgentBench](https://github.com/THUDM/AgentBench) — Tsinghua's multi-dimensional agent benchmark.
 - [AgentBoard](https://github.com/hkust-nlp/AgentBoard) — Multi-round agent evaluation platform.
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) — Live-site benchmark for browser agents completing everyday online workflows.
+- [EC2-Bench](https://github.com/OpenBMB/EC2-Bench) — OpenBMB benchmark evaluating edge-cloud LLM agent collaboration across task success, cloud cost, and privacy exposure on 128 workspace tasks. MIT.
 - [ExploitGym](https://github.com/sunblaze-ucb/exploitgym) — Large-scale benchmark built from real-world CVEs for evaluating whether AI agents can develop working exploits. From UC Berkeley's Sunblaze lab. Apache-2.0.
 - [GAIA](https://huggingface.co/gaia-benchmark) — General AI Assistants benchmark by Meta.
 - [LangTest](https://github.com/PacificAI/langtest) — Testing framework for delivering safe & effective language models.
