@@ -164,6 +164,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Amazon Bedrock Agents](https://aws.amazon.com/bedrock/agents/) — AWS managed agent service.
 - [Anthropic Claude + Tool Use](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) — Claude's function calling and agent capabilities.
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) — All-in-one desktop & Docker AI app with built-in RAG, agents, and MCP.
+- [Autotouch AI](https://www.autotouch.ai/) — AI sales engagement platform with Research Tables, 5-provider enrichment, multichannel sequences, and a hosted OAuth MCP server.
 - [Azure AI Foundry](https://ai.azure.com/) — Full-stack AI platform with agent capabilities.
 - [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) — Anthropic's hosted agent execution environment (public beta, April 2026). Stateful sessions, built-in sandboxing, and tool execution without managing your own infrastructure.
 - [Composio](https://github.com/ComposioHQ/composio) — 1000+ toolkits, auth management, and sandboxed workbench for AI agents.
