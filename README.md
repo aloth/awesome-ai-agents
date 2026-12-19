@@ -173,6 +173,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [LazyMind](https://github.com/LazyAGI/LazyMind) — Self-hosted skill runtime for workflows with persisted state and artifacts.
 - [MaxKB](https://github.com/1Panel-dev/MaxKB) — Open-source platform for building enterprise-grade agents.
 - [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) — Low-code agent builder. Integrates with M365, Dynamics, Power Platform.
+- [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for businesses, IT teams, and MSPs with human approval gates, a 49-row public proof ledger, and free browser-only governance tools.
 - [n8n](https://n8n.io/) — Workflow automation with native AI agent capabilities and MCP support.
 - [Open Design](https://github.com/nexu-io/open-design) — Open-source vibe design workspace where your coding agent becomes the design engine. Prototypes, landing pages, dashboards, slides, images, and video with HTML/PDF/PPTX/MP4 export. Supports Claude Code, Codex, Cursor, Gemini, OpenCode, and 20+ CLIs. Apache-2.0.
 - [OpenAI Assistants API](https://platform.openai.com/docs/assistants/overview) — OpenAI's managed agent platform with tools and retrieval.
