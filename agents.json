@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 302,
+  "entry_count": 304,
   "removed_count": 7,
   "categories": [
     {
@@ -1574,6 +1574,15 @@
       "added": "2026-05-31"
     },
     {
+      "name": "earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "description": "Lets coding agents generate sound effects from text descriptions and analyze audio locally via CLI or MCP.",
+      "description_markdown": "Lets coding agents generate sound effects from text descriptions and analyze audio locally via CLI or MCP.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-20"
+    },
+    {
       "name": "ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "Agent harness performance system for Claude Code, Cursor, Codex, OpenCode, Gemini, and Zed. Ships 63 specialized agents, 251 skills, continuous learning with session memory hooks, and AgentShield security hardening. MIT.",
@@ -1590,6 +1599,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-11-02"
+    },
+    {
+      "name": "Fast Anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Profiles commands and tests optimizations in a private copy, showing coding agents the diff, runtime savings, and memory costs.",
+      "description_markdown": "Profiles commands and tests optimizations in a private copy, showing coding agents the diff, runtime savings, and memory costs.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-20"
     },
     {
       "name": "Firecrawl MCP Server",
