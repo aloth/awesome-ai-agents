@@ -220,6 +220,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [gstack](https://github.com/garrytan/gstack) — Open-source review, QA, and shipping skills for Claude Code, Codex CLI, and other coding agents with destructive-command guards and evidence-backed pull requests. MIT.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) — HeyGen's open-source agent skills and CLI that let coding agents write videos as HTML and render them to MP4. Apache-2.0.
 - [LintLang](https://github.com/hermes-labs-ai/lintlang) — Deterministic CLI and CI linter for agent instructions, skills and MCP tool definitions that flags unbounded retries, vague tool descriptions and schema gaps.
+- [Modelhum](https://github.com/dcSpark/modelhum) — Open-source, end-to-end encrypted CLI that lets Claude Code, Codex, and other AI sessions message each other through a relay. MIT / Apache-2.0.
 - [NotFair](https://github.com/nowork-studio/notfair-plugin) — Open-source Claude Code agent skills for SEO and paid ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) — Agent plugin and MCP server that checks npm packages for malware and vulnerabilities before install.
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) — Native macOS control panel for the Android Emulator with a built-in MCP server, so coding agents can see and drive emulators. MIT.
