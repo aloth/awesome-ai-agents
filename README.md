@@ -229,6 +229,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [QuantDinger](https://github.com/OpenByteInc/QuantDinger) — MCP server and CLI for comparing Python strategy backtests and inspecting the settings behind each run on a self-hosted instance.
 - [re_gent](https://github.com/regent-vcs/re_gent) — Version control purpose-built for AI coding agent activity. Auto-captures every agent turn (Claude Code, Codex, OpenCode) as an inspectable step, with `rgt log`, `rgt blame`, and `rgt show` for auditable, prompt-level history alongside your existing git workflow.
 - [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) — Self-hosted agent runtime with MCP tools, sandboxed execution, sessions, approvals, audit trails, and replay.
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — Local photographic memory MCP server and CLI for Claude Code, Codex, and MCP clients — search screen history, recent context, and local call transcripts on macOS and Windows.
 - [Screenpipe](https://github.com/screenpipe/screenpipe) — Local computer history that gives AI agents searchable screen and audio context.
 - [Sculta](https://github.com/wrong-nebula/sculta) — Pure-Rust headless 3D polyhedral modeling engine for AI agents with a declarative pipe language, CLI, WASM build, and MCP server. GPL-3.0.
 - [SerpApi MCP Server](https://github.com/serpapi/serpapi-mcp) — Official MCP server that gives AI agents live Google, Bing, YouTube, Amazon and other search results, plus individual web page extraction.
