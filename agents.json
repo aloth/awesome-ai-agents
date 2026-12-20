@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 305,
+  "entry_count": 306,
   "removed_count": 7,
   "categories": [
     {
@@ -266,6 +266,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-03-22"
+    },
+    {
+      "name": "Evo Agents",
+      "url": "https://github.com/maycuatroi1/evo-agents",
+      "description": "Self-hosted hub where coding agents share a project graph and workers verify plan steps in isolated Git worktrees.",
+      "description_markdown": "Self-hosted hub where coding agents share a project graph and workers verify plan steps in isolated Git worktrees.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-20"
     },
     {
       "name": "firstmate",
