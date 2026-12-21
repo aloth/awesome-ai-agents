@@ -305,6 +305,8 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [SmolVM](https://github.com/CelestoAI/celesto) — Open-source microVM sandbox infrastructure for code execution, browser use, and AI agents. macOS/Linux support, snapshotting, pause/resume, and persistent environments across turns. Apache-2.0.
 - [SPACE](https://github.com/perplexityai/SPACE) — Perplexity's self-hosted Sandboxed Platform for Agentic Code Execution. Runs agent and user code in isolated Firecracker microVMs behind an HTTP/SSE API, with templates, pause/suspend/wake, Kubernetes warm pools, snapshot restore, and an E2B compatibility wrapper so the E2B Python SDK works against it. Deploys locally on Kind or via a reference EKS setup. Rust, Apache-2.0, pre-1.0.
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) — Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for AI coding agents: checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/page structure locally with zero API key.
+
 ## Evaluation & Testing
 
 - [agent-qa](https://github.com/vostride/agent-qa) — Self-improving QA agent for natural-language web/mobile regression tests with memory, MCP, and skills.
