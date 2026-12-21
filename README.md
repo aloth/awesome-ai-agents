@@ -222,6 +222,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) — Open-source agent skills that teach coding agents to make motion graphics, kinetic typography, data-viz, explainers and short-form video. MIT.
 - [LintLang](https://github.com/hermes-labs-ai/lintlang) — Deterministic CLI and CI linter for agent instructions, skills and MCP tool definitions that flags unbounded retries, vague tool descriptions and schema gaps.
 - [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) — A tutor skill with table-driven permissions, source-grounded quizzes and a scripted model-behavior benchmark.
+- [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) — Lets an agent create a narrated video draft from references, retain the original task ID, and retrieve or request revisions through a metered API.
 - [NotFair](https://github.com/nowork-studio/notfair-plugin) — Open-source Claude Code agent skills for SEO and paid ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) — Agent plugin and MCP server that checks npm packages for malware and vulnerabilities before install.
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) — Native macOS control panel for the Android Emulator with a built-in MCP server, so coding agents can see and drive emulators. MIT.
