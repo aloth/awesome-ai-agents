@@ -237,6 +237,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) — Self-hosted agent runtime with MCP tools, sandboxed execution, sessions, approvals, audit trails, and replay.
 - [Screenpipe](https://github.com/screenpipe/screenpipe) — Local computer history that gives AI agents searchable screen and audio context.
 - [Sculta](https://github.com/wrong-nebula/sculta) — Pure-Rust headless 3D polyhedral modeling engine for AI agents with a declarative pipe language, CLI, WASM build, and MCP server. GPL-3.0.
+- [SearchApi MCP Server](https://www.searchapi.io/integrations/mcp) — Official hosted MCP server that gives AI agents live results from Google (web, Maps, Shopping, News, Scholar), Bing, YouTube and Amazon over Streamable HTTP.
 - [SerpApi MCP Server](https://github.com/serpapi/serpapi-mcp) — Official MCP server that gives AI agents live Google, Bing, YouTube, Amazon and other search results, plus individual web page extraction.
 - [Superpowers](https://github.com/obra/superpowers) — Agentic skills framework and software development methodology for coding agents. Enforces design-before-code, tests-before-features workflows. Works with Claude Code, Codex, Gemini CLI, OpenCode, Cursor, and GitHub Copilot.
 - [Tapetide MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) — MCP server giving agents Indian stock market data for about 8,200 NSE and BSE stocks.
