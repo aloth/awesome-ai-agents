@@ -4,8 +4,8 @@
 
 ### Adding an entry
 
-- One line per entry: `- [Name](https://...) — Description`, one sentence, ideally under 25 words
-- Sort alphabetically within the section; no duplicates across sections
+- One line per entry: `- [Name](https://...) — Description`, one sentence, preferably 25 words or fewer
+- Sort alphabetically within each section or subsection, except Research Papers and Community, which keep editorial order.
 - No promotional content or paid placements
 
 What qualifies depends on the kind of entry:
@@ -33,10 +33,20 @@ These requirements apply when an entry is added. Existing entries stay unless th
 
 **Edit `README.md` only.** `agents.json` and the [landing page](https://aloth.github.io/awesome-ai-agents/) are generated from `README.md` after your PR is merged. A PR that changes `agents.json` fails the format check. The check also reports entries that do not follow the line format above.
 
+## What CI checks
+
+Every PR reports the required `check` status. Documentation-only changes outside the list still report a result. Changes to the list, scripts or check workflow run the validator and regression tests. Keep entry submissions separate from maintenance changes.
+
+- Start at column one with a hyphen and a space. Keep the name, HTTPS link, optional publication year and description on the same line. Use the separator shown above, with one space on each side.
+- Do not repeat names or links across sections. A paper may share its project's name if the links differ. For duplicate checks, fragments, common tracking parameters and trailing slashes do not distinguish links. GitHub repository roots also ignore query parameters and a final `.git`.
+- Descriptions over 25 words trigger a warning, not a rejection. Eligibility and editorial quality are reviewed separately from formatting.
+
+Run `python3 scripts/build_agents_json.py --check` locally. To run the regression suite, use `python3 -m unittest discover -s scripts`.
+
 ## Quality Checks
 
 Before submitting, verify:
 - [ ] Link works and is not behind a paywall (for tools/frameworks)
 - [ ] Entry meets the requirement for its kind (see the table above)
-- [ ] Description is one sentence, ideally under 25 words
-- [ ] Correct alphabetical placement
+- [ ] Description is one sentence, preferably 25 words or fewer
+- [ ] Correct placement for the section

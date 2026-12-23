@@ -66,7 +66,7 @@ body:
     id: description
     attributes:
       label: One-line description
-      description: "One sentence, ideally under 25 words. Describe what it does, not why it's great."
+      description: "One sentence, preferably 25 words or fewer. Describe what it does, not why it's great."
       placeholder: "e.g. Lightweight Python framework for multi-agent collaboration."
     validations:
       required: true

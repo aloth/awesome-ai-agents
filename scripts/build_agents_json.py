@@ -16,11 +16,14 @@ Standard library only.
 """
 
 import datetime
+import ipaddress
 import json
+import posixpath
 import re
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import parse_qsl, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
@@ -66,12 +69,45 @@ def plain(markdown):
     return text.strip()
 
 
+def link_identity(url):
+    """Compare current listings only. Keep the historical url_key unchanged."""
+    parts = urlsplit(url)
+    host = parts.hostname
+    if not url.startswith('https://') or not host or parts.username is not None:
+        raise ValueError('expected an https:// link with a host and no credentials')
+    if parts.netloc.endswith(':') or re.search(r'[\\<>"()\x00-\x20\x7f]|%(?![0-9a-fA-F]{2})', url):
+        raise ValueError('invalid URL, encode reserved characters in the link')
+    port = parts.port  # urlsplit validates the port on access.
+    host = host.removesuffix('.').encode('idna').decode().lower()
+    if ':' in host or re.fullmatch(r'[0-9.]+', host):
+        host = str(ipaddress.ip_address(host))
+    elif not all(re.fullmatch(r'[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?', label)
+                 for label in host.split('.')):
+        raise ValueError('invalid host')
+
+    def unreserved(match):
+        char = chr(int(match[1], 16))
+        return char if char.isascii() and (char.isalnum() or char in '-._~') else match[0].upper()
+
+    path = re.sub(r'%([0-9a-fA-F]{2})', unreserved, parts.path).rstrip('/')
+    if host in {'github.com', 'www.github.com'}:
+        host, path = 'github.com', posixpath.normpath(path or '/')
+    query = tuple((k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+                  if not k.lower().startswith('utm_') and k.lower() not in {'gclid', 'fbclid'})
+    if host == 'github.com' and re.fullmatch(r'/[^/]+/[^/]+', path):
+        path, query = path.lower().removesuffix('.git'), ()
+    return host, None if port == 443 else port, path, query
+
+
 def parse(readme_text):
     entries, categories, errors = [], [], []
     category = subcategory = None
 
+    after_entry = False
     for number, line in enumerate(readme_text.splitlines(), 1):
         line = line.rstrip()
+        continuation = after_entry
+        after_entry = after_entry and not line
         if line.startswith("## "):
             category = line[3:].strip()
             subcategory = None
@@ -83,9 +119,15 @@ def parse(readme_text):
             if categories and category not in SKIPPED_SECTIONS:
                 categories[-1]["subcategories"].append({"name": subcategory, "slug": slugify(subcategory)})
             continue
-        if not line.startswith("- ") or category is None or category in SKIPPED_SECTIONS:
+        if not category or category in SKIPPED_SECTIONS or not line or line == '---':
             continue
-        if category in TEXT_ONLY_SECTIONS and not line.startswith("- ["):
+        if line.startswith('<!--') and line.endswith('-->'):
+            continue
+        if not line.startswith('- '):
+            if continuation or re.match(r'^\s*(?:[-*+](?:\s|$)|\d+[.)]\s|[-*+]?\[)', line):
+                errors.append(f"README.md:{number}: use one unindented '- [Name](URL)' line per entry")
+            continue
+        if category in TEXT_ONLY_SECTIONS and not line[2:].lstrip().startswith('['):
             continue
 
         match = ENTRY.match(line)
@@ -95,11 +137,14 @@ def parse(readme_text):
         if match.group("sep") != SEPARATOR:
             errors.append(f"README.md:{number}: use '{SEPARATOR.strip()}' (em dash with a space on each side) between the link and the description")
         url = match.group("url")
-        if not url.startswith("https://"):
-            errors.append(f"README.md:{number}: the link must start with https://")
+        after_entry = True
+        if not match.group("name").strip() or "[" in match.group("name"):
+            errors.append(f"README.md:{number}: the entry needs a name")
 
         description_md = match.group("desc").strip()
         description_plain = plain(description_md)
+        if not description_plain.strip():
+            errors.append(f"README.md:{number}: missing description")
         if description_md.count("[") != description_md.count("]") or description_md.count("(") != description_md.count(")"):
             errors.append(f"README.md:{number}: unbalanced brackets or parentheses in description")
         if DANGLING_END_WORDS.search(description_plain):
@@ -117,12 +162,26 @@ def parse(readme_text):
             entry["year"] = int(match.group("year"))
         entries.append(entry)
 
-    seen = {}
+    seen_links, seen_names, historical_keys = {}, {}, {}
     for entry in entries:
-        key = entry["url"].rstrip("/").lower()
-        if key in seen:
-            errors.append(f"duplicate link: '{entry['name']}' and '{seen[key]}' both point to {entry['url']}")
-        seen[key] = entry["name"]
+        location = f"README.md:{entry['_line']}"
+        # A project and its research paper may legitimately share a name.
+        name = " ".join(entry["name"].casefold().split())
+        kind = (name, entry["category"] == "Research Papers")
+        if kind in seen_names:
+            errors.append(f"{location}: duplicate name, first listed on line {seen_names[kind]}")
+        seen_names.setdefault(kind, entry["_line"])
+        try:
+            key = link_identity(entry["url"])
+        except ValueError as exc:
+            errors.append(f"{location}: invalid link ({exc})")
+            continue
+        legacy = url_key(entry["url"])
+        first = seen_links.get(key) or historical_keys.get(legacy)
+        if first:
+            errors.append(f"{location}: duplicate link, first listed on line {first}")
+        seen_links.setdefault(key, entry["_line"])
+        historical_keys.setdefault(legacy, entry["_line"])
 
     last_in_section = {}
     for entry in entries:

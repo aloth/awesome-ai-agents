@@ -2,10 +2,6 @@ name: Check list format
 
 on:
   pull_request:
-    paths:
-      - README.md
-      - agents.json
-      - scripts/**
 
 permissions:
   contents: read
@@ -13,48 +9,71 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
 
-      - name: README.md entries follow the list format
-        run: python3 scripts/build_agents_json.py --check --github
-
-      - name: agents.json is not edited by hand
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: |
-          if git diff --name-only "$BASE_SHA" HEAD -- agents.json | grep -q .; then
-            echo "::error file=agents.json::agents.json is generated from README.md after merge. Please revert your changes to agents.json and edit README.md only."
-            exit 1
-          fi
-
-      - name: Warn on long added descriptions (>25 words)
+      - name: Determine which checks apply
+        id: scope
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           python3 - <<'PY'
-          import os, re, subprocess
-          base = os.environ["BASE_SHA"]
-          diff = subprocess.check_output(
-              ["git", "diff", "-U0", base, "HEAD", "--", "README.md"], text=True
+          import os, subprocess
+          paths = set(subprocess.check_output([
+              "git", "diff", "--no-renames", "--name-only", "-z", os.environ["BASE_SHA"], "HEAD"
+          ]).split(b"\0")) - {b""}
+          if b"agents.json" in paths:
+              raise SystemExit("agents.json is generated. Revert it and edit README.md instead.")
+          relevant = bool(paths & {b"README.md", b".github/workflows/check.yml"}) or any(
+              p.startswith(b"scripts/") for p in paths
           )
-          hunk_line = 0
-          for raw in diff.splitlines():
-              m = re.match(r"^@@ -\d+(?:,\d+)? \+(\d+)(?:,\d+)? @@", raw)
-              if m:
-                  hunk_line = int(m.group(1))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"validate={int(relevant)}", file=output)
+              print(f"mixed={int(b'README.md' in paths and len(paths) > 1)}", file=output)
+          PY
+
+      - name: Test the validator
+        if: steps.scope.outputs.validate == '1'
+        run: python3 -m unittest discover -s scripts
+
+      - name: Check README entries
+        if: steps.scope.outputs.validate == '1'
+        run: python3 scripts/build_agents_json.py --check --github
+
+      - name: Check entry scope and warn on descriptions over 25 words
+        if: steps.scope.outputs.validate == '1'
+        env:
+          MIXED: ${{ steps.scope.outputs.mixed }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess
+          from collections import Counter
+          from pathlib import Path
+          from scripts.build_agents_json import parse
+
+          base = os.environ["BASE_SHA"]
+          before = subprocess.check_output(["git", "show", f"{base}:README.md"]).decode()
+          after = Path("README.md").read_text(encoding="utf-8")
+          old = parse(before)[0]
+          new = parse(after)[0]
+          if os.environ["MIXED"] == "1" and old != new:
+              raise SystemExit("Submit list entries separately from other file changes.")
+
+          previous = Counter((e["name"], e["description_markdown"]) for e in old)
+          lines = after.splitlines()
+          for entry in new:
+              key = entry["name"], entry["description_markdown"]
+              if previous[key]:
+                  previous[key] -= 1
                   continue
-              if raw.startswith("+") and not raw.startswith("+++"):
-                  line = raw[1:]
-                  em = re.match(r"^- \[([^\]]+)\]\(([^)\s]+)\)(?: \(\d{4}\))? \u2014 (.+)$", line)
-                  if em:
-                      name, desc = em.group(1), em.group(3).strip()
-                      words = len(desc.split())
-                      if words > 25:
-                          print(
-                              f"::warning file=README.md,line={hunk_line}::Description for '{name}' has {words} words (CONTRIBUTING.md asks for one sentence, ideally under 25 words)."
-                          )
-                  hunk_line += 1
+              words = len(entry["description_markdown"].split())
+              if words > 25:
+                  prefix = f"- [{entry['name']}]({entry['url']})"
+                  line = next(i for i, text in enumerate(lines, 1) if text.startswith(prefix))
+                  print(f"::warning file=README.md,line={line}::Description has {words} words; prefer 25 or fewer.")
           PY
