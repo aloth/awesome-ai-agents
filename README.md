@@ -130,6 +130,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [ZCode](https://github.com/zai-org/ZCode) — Z.ai's open-source AI coding workspace with desktop, browser, and terminal (TUI) interfaces around one agent CLI and runtime. Apache-2.0.
 
 ### Personal AI Agents
+- [Cue by Sophon](https://heycue.io/) — Local-first macOS and Windows personal voice and meeting AI workspace with on-device Gemma 4 support (featured in Google DeepMind Gemmaverse).
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) — Nous Research's open-source self-improving personal AI agent. Closed learning loop, multi-platform gateway (Telegram, Discord, Slack, WhatsApp, Signal), MCP integration, and cron scheduling.
 - [Mercury Agent](https://github.com/cosmicstack-labs/mercury-agent) — Soul-driven personal AI agent with permission-hardened tools, token budgets, and multi-channel access (CLI or Telegram). MIT.
 - [Mika](https://github.com/wangzan101/Mika) — On-device Android agent that operates apps and the web on a hidden background screen while you keep using the phone. Apache-2.0.
