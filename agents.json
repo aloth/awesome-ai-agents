@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 309,
+  "entry_count": 310,
   "removed_count": 7,
   "categories": [
     {
@@ -2961,6 +2961,15 @@
       "category": "Tutorials & Courses",
       "subcategory": null,
       "added": "2026-02-18"
+    },
+    {
+      "name": "NeoMundi: Checking booking replies with n8n",
+      "url": "https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/n8n-neomundi-reservations/README.md",
+      "description": "Compare a booking agent’s replies with the reservation ledger and inspect false alerts using ten synthetic cases.",
+      "description_markdown": "Compare a booking agent’s replies with the reservation ledger and inspect false alerts using ten synthetic cases.",
+      "category": "Tutorials & Courses",
+      "subcategory": null,
+      "added": "2026-12-23"
     },
     {
       "name": "Prompt Engineering Guide",
