@@ -384,6 +384,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Microsoft: Build AI Agents with Azure AI Foundry](https://learn.microsoft.com/training/) — Official Microsoft Learn path.
 - [Microsoft: MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) — Curriculum for Model Context Protocol with cross-language examples.
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) — Comprehensive guides for prompt engineering, RAG, and AI agents.
+- [Visual AI Agent Architecture Notes](https://github.com/Surenkh/visual-ai-product-notes) — Free visual diagrams covering MCP vs. API, 4-channel context routing (Skills, MCP, RAG, Memory), CoALA memory types, and memory poisoning defenses.
 
 ## Use Cases & Case Studies
 
