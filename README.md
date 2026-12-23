@@ -183,6 +183,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [OpenWork](https://github.com/different-ai/openwork) — OpenWork gives teams an open-source desktop, cloud, and CLI workplace for AI agents, shared skills, live artifacts, and MCP connectors with any model provider.
 - [Relevance AI](https://relevanceai.com/) — No-code AI agent platform.
 - [Trigger.dev](https://github.com/triggerdotdev/trigger.dev) — Build and deploy fully-managed AI agents and workflows.
+- [Velorimi](https://velorimi.com) — Browser-based multi-character AI roleplay and interactive story theater with editable memory and one-click card import.
 - [Viglet Turing ES](https://github.com/openviglet/turing) — Open-source enterprise-search platform with RAG chat and AI agents over your own content; faceted/hybrid search on a pluggable Solr/Elasticsearch/Lucene backend. Self-hostable, Apache-2.0.
 
 ## Agent Infrastructure
