@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 308,
+  "entry_count": 309,
   "removed_count": 7,
   "categories": [
     {
@@ -2811,6 +2811,16 @@
       "subcategory": "Multi-Agent Systems",
       "year": 2023,
       "added": "2026-02-18"
+    },
+    {
+      "name": "NeuroMAS",
+      "url": "https://arxiv.org/abs/2605.16757",
+      "description": "Trainable network of role-free LLM agents whose LoRA adapters are trained jointly with REINFORCE from one shared terminal reward.",
+      "description_markdown": "Trainable network of role-free LLM agents whose LoRA adapters are trained jointly with REINFORCE from one shared terminal reward.",
+      "category": "Research Papers",
+      "subcategory": "Multi-Agent Systems",
+      "year": 2026,
+      "added": "2026-12-23"
     },
     {
       "name": "PaperOrchestra",
