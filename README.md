@@ -294,6 +294,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Cloudroom](https://github.com/davidondrej/cloudroom) — Open-source runtime that runs Claude Code, Codex, Pi, and OpenCode in isolated cloud sandboxes and teleports live sessions between macOS and the cloud. Apache-2.0.
 - [CubeSandbox](https://github.com/TencentCloud/CubeSandbox) — Tencent Cloud's instant, concurrent, secure, and lightweight Rust-based sandbox for AI agents. Sub-second cold start with strong isolation for tool execution and code interpreters.
 - [Daytona](https://www.daytona.io/) — Secure and elastic infrastructure for running AI-generated code.
+- [Depot Sandboxes](https://depot.dev/products/sandboxes) — Isolated Linux microVMs for running agents, tests, and code on x86-64 or ARM64, with Docker support and a Node.js SDK.
 - [devvm](https://github.com/devvmhq/devvm) — Isolated per-project Linux VM sandboxes on macOS and Linux (via Lima/QEMU) preloaded with your project's toolchain for humans or coding agents. MIT.
 - [E2B](https://github.com/e2b-dev/e2b) — Cloud sandboxes for AI agents. Secure code execution environments.
 - [forkd](https://github.com/deeplethe/sandstorm) — `fork()` for AI agent microVMs. Spawn 100 children in ~100ms from a warm parent, BRANCH a live VM in ~150ms. KVM-isolated with snapshot copy-on-write. Apache-2.0.
