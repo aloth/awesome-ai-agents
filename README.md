@@ -51,6 +51,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [LightAgent](https://github.com/wanxingai/LightAgent) — Lightweight Python agent framework with tools, memory, MCP/SSE, Skills, workflows, and LightSwarm.
 - [Locus](https://github.com/oracle/locus) — Oracle's Python SDK for multi-agent workflows (graph, swarm, handoff, A2A), where every consequential tool call passes a policy gate first.
 - [LumiBot](https://github.com/Lumiwealth/lumibot) — Python framework for AI trading agents where research agents hand findings to one trading agent across backtests and live trading on 12 brokers.
+- [Mainplane](https://github.com/mainplane-ai/mainplane) — Lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.
 - [Markus](https://github.com/markus-global/markus) — Open-source AI workforce platform for building and running teams of AI agents.
 - [Mastra](https://github.com/mastra-ai/mastra) — TypeScript-first AI agent framework with workflows, RAG, and integrations.
 - [MetaGPT](https://github.com/FoundationAgents/MetaGPT) — Multi-agent framework that mimics a software company with roles (PM, architect, engineer).
