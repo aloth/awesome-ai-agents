@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 310,
+  "entry_count": 311,
   "removed_count": 7,
   "categories": [
     {
@@ -338,6 +338,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-10-25"
+    },
+    {
+      "name": "Mainplane",
+      "url": "https://github.com/mainplane-ai/mainplane",
+      "description": "Lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.",
+      "description_markdown": "Lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-24"
     },
     {
       "name": "Markus",
