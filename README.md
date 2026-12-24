@@ -241,6 +241,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [SerpApi MCP Server](https://github.com/serpapi/serpapi-mcp) — Official MCP server that gives AI agents live Google, Bing, YouTube, Amazon and other search results, plus individual web page extraction.
 - [Superpowers](https://github.com/obra/superpowers) — Agentic skills framework and software development methodology for coding agents. Enforces design-before-code, tests-before-features workflows. Works with Claude Code, Codex, Gemini CLI, OpenCode, Cursor, and GitHub Copilot.
 - [Tapetide MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) — MCP server giving agents Indian stock market data for about 8,200 NSE and BSE stocks.
+- [Tenderline.uk](https://tenderline.uk/ai-assistant) — Hosted read-only Streamable HTTP MCP server (`https://mcp.tenderline.uk/mcp`, OAuth 2.1) and 4 MIT skills ([vividanalyticsuk/tenderline-ai-integrations](https://github.com/vividanalyticsuk/tenderline-ai-integrations)) for UK public procurement intelligence: Find a Tender and Contracts Finder search, buyer and supplier profiles, CPV lookup, and lot-level competition.
 - [ViralForge](https://github.com/fendouai/ViralForge) — Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) — Agent skill and MCP server for X data workflows.
 
