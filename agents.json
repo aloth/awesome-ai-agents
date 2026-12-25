@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 311,
+  "entry_count": 312,
   "removed_count": 7,
   "categories": [
     {
@@ -1359,6 +1359,15 @@
       "category": "Platforms & Low-Code",
       "subcategory": null,
       "added": "2026-10-30"
+    },
+    {
+      "name": "Manor AI",
+      "url": "https://github.com/manor-os/manor-ai",
+      "description": "Self-hosted workspace where AI agents run business tasks against a team's documents and tools, pausing for human approval before sensitive actions.",
+      "description_markdown": "Self-hosted workspace where AI agents run business tasks against a team's documents and tools, pausing for human approval before sensitive actions.",
+      "category": "Platforms & Low-Code",
+      "subcategory": null,
+      "added": "2026-12-25"
     },
     {
       "name": "MaxKB",
