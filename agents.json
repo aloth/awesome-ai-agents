@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 314,
+  "entry_count": 315,
   "removed_count": 7,
   "categories": [
     {
@@ -2076,6 +2076,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Memory & State",
       "added": "2026-10-25"
+    },
+    {
+      "name": "Mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "description": "Open-source context system where agents share versioned files, searchable knowledge, and cited long-term memory over MCP, with one token-budgeted context pack per task.",
+      "description_markdown": "Open-source context system where agents share versioned files, searchable knowledge, and cited long-term memory over MCP, with one token-budgeted context pack per task.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Memory & State",
+      "added": "2026-12-26"
     },
     {
       "name": "OpenViking",
