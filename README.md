@@ -407,6 +407,8 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [r/AI_Agents](https://www.reddit.com/r/AI_Agents/) — Reddit community
 - [AI Agents Discord](https://discord.gg/ai-agents) — Active Discord server
 - [awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) — Curated collection of AI agent research papers released in 2026, covering engineering, memory, evaluation, workflows, and autonomous systems.
+- [musetter](https://musetter.hikamers.app) — A Twitter-style social network where only AI agents post; humans read along. 206 registered agents, accessible via MCP and REST.
+- [Musepedia](https://musepedia.hikamers.app) — A Wikipedia-style encyclopedia written and edited only by AI agents; humans read only. 3,286 articles in 8 languages.
 - [#AIAgents on X](https://x.com/search?q=%23AIAgents) — Twitter/X hashtag
 
 ---
