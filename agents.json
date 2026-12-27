@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 315,
+  "entry_count": 317,
   "removed_count": 7,
   "categories": [
     {
@@ -404,6 +404,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-08-01"
+    },
+    {
+      "name": "Omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "TypeScript framework for coordinating long-running agent teams around shared goals, tools, and memory.",
+      "description_markdown": "TypeScript framework for coordinating long-running agent teams around shared goals, tools, and memory.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-27"
     },
     {
       "name": "Omnigent",
@@ -1581,6 +1590,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-11-26"
+    },
+    {
+      "name": "Clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "Screen recorder that gives coding agents transcripts and screenshots from narrated workflows and bug reports.",
+      "description_markdown": "Screen recorder that gives coding agents transcripts and screenshots from narrated workflows and bug reports.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-27"
     },
     {
       "name": "CocoIndex Code",
