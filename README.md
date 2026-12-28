@@ -286,6 +286,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 ### Data Extraction
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) — Open-source LLM-friendly web crawler. High-performance async crawling.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) — Turn entire websites into LLM-ready markdown or structured data.
+- [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper) — Unofficial Google Jobs scraper that agents can call as an API or MCP tool to get listings with company, location, salary and apply links.
 
 ### Vector Databases
 - [Azure AI Search](https://azure.microsoft.com/products/ai-services/ai-search) — Enterprise search with vector + hybrid capabilities.
