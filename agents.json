@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 318,
+  "entry_count": 319,
   "removed_count": 7,
   "categories": [
     {
@@ -458,6 +458,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Multi-Agent Orchestration",
       "added": "2026-10-04"
+    },
+    {
+      "name": "Plex AI",
+      "url": "https://github.com/pnetcloud/plex-ai",
+      "description": "Configures specialist roles, per-role model profiles, and task handoffs for Codex, Claude Code, and Antigravity.",
+      "description_markdown": "Configures specialist roles, per-role model profiles, and task handoffs for Codex, Claude Code, and Antigravity.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Multi-Agent Orchestration",
+      "added": "2026-12-28"
     },
     {
       "name": "QM",
