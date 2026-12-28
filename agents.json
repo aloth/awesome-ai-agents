@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 317,
+  "entry_count": 318,
   "removed_count": 7,
   "categories": [
     {
@@ -2484,6 +2484,15 @@
       "category": "Evaluation & Testing",
       "subcategory": null,
       "added": "2026-02-18"
+    },
+    {
+      "name": "agentest",
+      "url": "https://github.com/srpadmanabhuni/agentest",
+      "description": "pytest plugin for AI agents that checks recorded traces and tool calls offline with fixed rules, with no LLM judge.",
+      "description_markdown": "pytest plugin for AI agents that checks recorded traces and tool calls offline with fixed rules, with no LLM judge.",
+      "category": "Evaluation & Testing",
+      "subcategory": null,
+      "added": "2026-12-28"
     },
     {
       "name": "ClawBench",
