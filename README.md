@@ -316,6 +316,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [agent-qa](https://github.com/vostride/agent-qa) — Self-improving QA agent for natural-language web/mobile regression tests with memory, MCP, and skills.
 - [AgentBench](https://github.com/THUDM/AgentBench) — Tsinghua's multi-dimensional agent benchmark.
 - [AgentBoard](https://github.com/hkust-nlp/AgentBoard) — Multi-round agent evaluation platform.
+- [agentest](https://github.com/srpadmanabhuni/agentest) — pytest plugin for AI agents that checks recorded traces and tool calls offline with fixed rules, with no LLM judge.
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) — Live-site benchmark for browser agents completing everyday online workflows.
 - [ExploitGym](https://github.com/sunblaze-ucb/exploitgym) — Large-scale benchmark built from real-world CVEs for evaluating whether AI agents can develop working exploits. From UC Berkeley's Sunblaze lab. Apache-2.0.
 - [GAIA](https://huggingface.co/gaia-benchmark) — General AI Assistants benchmark by Meta.
