@@ -340,6 +340,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) — Security scanner for MCP servers that traces tool inputs to command, file and network sinks in source and npm/PyPI packages, and checks live-server authentication. Apache-2.0.
 - [Gram](https://github.com/speakeasy-api/gram) — MCP control plane with role-scoped access, policies, threat detection, and searchable audit events.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Validation framework for LLM outputs.
+- [Hadj Studio Automation Kit & Sentinel Quant OS](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) — Self-hosted, air-gapped, zero-data-retention AI operating systems and FastAPI/n8n security audit MCP tooling for US/UK/EU hedge funds, M&A legal teams, family offices, and enterprise CTOs ($2,500/mo fixed institutional license, no discounts; [Sentinel Quant OS](https://whop.com/hadj-studio/products/sentinel-quant-hedge-fund-compliance-os-sec-17a-4-mifid-ii-dora/)).
 - [IronCurtain](https://github.com/provos/ironcurtain) — Open-source security layer for autonomous AI agents. Runs agents in isolated VMs to prevent prompt injection and rogue behavior.
 - [LangFair](https://github.com/cvs-health/langfair) — Python library for LLM bias and fairness assessments.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) — NVIDIA's programmable guardrails.
