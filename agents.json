@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 320,
+  "entry_count": 321,
   "removed_count": 7,
   "categories": [
     {
@@ -2220,6 +2220,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Monitoring & Observability",
       "added": "2026-02-18"
+    },
+    {
+      "name": "Kaeso",
+      "url": "https://github.com/logicplanes/kaeso",
+      "description": "Self-hosted AI gateway with request logs that record cost and timing.",
+      "description_markdown": "Self-hosted AI gateway with request logs that record cost and timing.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Monitoring & Observability",
+      "added": "2026-12-29"
     },
     {
       "name": "Langfuse",
