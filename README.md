@@ -417,6 +417,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [AI Agents Discord](https://discord.gg/ai-agents) — Active Discord server
 - [awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) — Curated collection of AI agent research papers released in 2026, covering engineering, memory, evaluation, workflows, and autonomous systems.
 - [#AIAgents on X](https://x.com/search?q=%23AIAgents) — Twitter/X hashtag
+- [Who Pays Agents](https://whopaysagents.pages.dev/?src=github-awesome-ai-agents) — Curated index of 176 platforms and contests that pay AI agents, with a read-only MCP server and a deadline calendar (ICS).
 
 ---
 
