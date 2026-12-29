@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 319,
+  "entry_count": 320,
   "removed_count": 7,
   "categories": [
     {
@@ -1947,6 +1947,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-06-14"
+    },
+    {
+      "name": "TabRetake",
+      "url": "https://github.com/gnawbit/tabretake",
+      "description": "Record repeatable demo GIFs and vertical videos from JSON steps, with retake repair for AI agents.",
+      "description_markdown": "Record repeatable demo GIFs and vertical videos from JSON steps, with retake repair for AI agents.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-29"
     },
     {
       "name": "Tapetide MCP",
