@@ -279,6 +279,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Bifrost](https://github.com/maximhq/bifrost) — Open-source, OpenAI-compatible AI gateway with multi-provider routing, fallbacks, MCP, and observability.
 - [Future AGI](https://github.com/future-agi/future-agi) — Open-source, end-to-end, self-hostable platform for evaluating, observing, and improving LLM and AI agent apps. Tracing, evals, simulations, datasets, gateway, and guardrails in one stack.
 - [Helicone](https://www.helicone.ai/) — LLM observability and cost tracking.
+- [Kaeso](https://github.com/logicplanes/kaeso) — Self-hosted AI gateway with request logs that record cost and timing.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM observability. Traces, evals, prompt management.
 - [LangSmith](https://smith.langchain.com/) — LangChain's debugging and monitoring platform.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — Records a coding-agent run below the harness and replays it offline byte-for-byte, or forks it from a checkpoint onto another model.
