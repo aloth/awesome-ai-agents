@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 321,
+  "entry_count": 322,
   "removed_count": 7,
   "categories": [
     {
@@ -1599,6 +1599,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Agent Skills & Tools",
       "added": "2026-11-26"
+    },
+    {
+      "name": "CADground",
+      "url": "https://github.com/flatlogic/cadground",
+      "description": "Open-source 3D agent harness that gives AI agents navigation, measurement and editable CAD tools for real-world scans.",
+      "description_markdown": "Open-source 3D agent harness that gives AI agents navigation, measurement and editable CAD tools for real-world scans.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Agent Skills & Tools",
+      "added": "2026-12-30"
     },
     {
       "name": "Clipy",
