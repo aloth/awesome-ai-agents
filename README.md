@@ -69,7 +69,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Raven](https://github.com/EverMind-AI/Raven) — Harness of harnesses: plans tasks as DAGs and delegates them to built-in and third-party agents.
 - [RocketRide](https://github.com/rocketride-org/rocketride-server) — Open source AI meta-harness for companies and pro-builders building durable AI agents at production scale.
 - [Ruflo](https://github.com/ruvnet/ruflo) — Agent orchestration platform optimized for Claude. Features self-learning swarms, distributed intelligence, RAG integration, and native Claude Code/Codex integration. Formerly claude-flow.
-- [SECTOR ZERO](https://github.com/gorbenborgen-maker/sector-zero) — Autonomous 2.5D post-nuclear bunker survival simulator powered by local Ollama + Utility AI, with double-entry resource conservation, dynamic lighting, council trials with room alibis, and God Mode. MIT.
+- [SECTOR ZERO](https://github.com/gorbenborgen-maker/sector-zero) – Local Ollama + Utility AI 2.5D post-nuclear bunker survival simulator with double-entry resource conservation, dynamic lighting, council trials, and God Mode.
 - [Seira](https://github.com/seira-bot/seira) — Open-source desktop app that runs Claude Code, Codex, Gemini and other AI engines as one team of bots, with approval before risky steps.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) — Microsoft's SDK for AI orchestration. Plugins, planners, and memory.
 - [Sno Station](https://github.com/sno-ai/sno-station) — Runs Codex, Claude Code, Cursor and OpenClaw as one team: handoff at usage limits, cross-review.
