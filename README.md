@@ -326,6 +326,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [GAIA](https://huggingface.co/gaia-benchmark) — General AI Assistants benchmark by Meta.
 - [LangTest](https://github.com/PacificAI/langtest) — Testing framework for delivering safe & effective language models.
 - [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — Parallel exploratory mobile QA running Claude Code agents across iOS Simulators and Android emulators on GitHub Actions to catch broken flows, layout, and accessibility bugs. MIT.
+- [Nemesis](https://github.com/kopekijay11-hub/nemesis) — Deterministic red-team harness for AI agents: prompt-injection batteries with clean controls and an MCP pin/verify scanner; Python stdlib only, MIT.
 - [RuLES](https://github.com/normster/llm_rules) — Benchmark for evaluating rule-following in language models.
 - [SWE-bench](https://www.swebench.com/) — Benchmark for software engineering agents.
 - [ToolBench](https://github.com/OpenBMB/ToolBench) — Benchmark for tool-use capabilities.
