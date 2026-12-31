@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 322,
+  "entry_count": 323,
   "removed_count": 7,
   "categories": [
     {
@@ -2256,6 +2256,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Monitoring & Observability",
       "added": "2026-02-18"
+    },
+    {
+      "name": "LangWatch",
+      "url": "https://github.com/langwatch/langwatch",
+      "description": "Open-source platform to trace, evaluate and test LLM apps and agents, with agent simulations and prompt management.",
+      "description_markdown": "Open-source platform to trace, evaluate and test LLM apps and agents, with agent simulations and prompt management.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Monitoring & Observability",
+      "added": "2026-12-31"
     },
     {
       "name": "OrcaReplay",
