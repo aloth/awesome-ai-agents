@@ -249,6 +249,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [TabRetake](https://github.com/gnawbit/tabretake) — Record repeatable demo GIFs and vertical videos from JSON steps, with retake repair for AI agents.
 - [Tapetide MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) — MCP server giving agents Indian stock market data for about 8,200 NSE and BSE stocks.
 - [ViralForge](https://github.com/fendouai/ViralForge) — Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.
+- [WareRushAI](https://warerushai.com) — European multichannel e-commerce and `<200ms` WMS platform with an OAuth 2.1 Remote MCP server covering 30+ webshops, 165 Mirakl marketplaces, and 60+ couriers.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) — Agent skill and MCP server for X data workflows.
 
 ### Memory & State
