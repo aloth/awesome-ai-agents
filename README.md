@@ -248,6 +248,8 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Superpowers](https://github.com/obra/superpowers) — Agentic skills framework and software development methodology for coding agents. Enforces design-before-code, tests-before-features workflows. Works with Claude Code, Codex, Gemini CLI, OpenCode, Cursor, and GitHub Copilot.
 - [TabRetake](https://github.com/gnawbit/tabretake) — Record repeatable demo GIFs and vertical videos from JSON steps, with retake repair for AI agents.
 - [Tapetide MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) — MCP server giving agents Indian stock market data for about 8,200 NSE and BSE stocks.
+- [Vexil](https://github.com/l4rp7/vexil) — Zero-dependency Rust scientific verification kernel, systems language, and local stdio MCP server exposing 64 tools behind a bounded 2-tool default (`vexil_find`, `vexil_exec`), with arbitrary-precision `BigInt` Sylvester PSD and conservation checks, Lean 4 theorem export, and tamper-evident preprint verification. MIT.
+- [Vexil-Evo](https://github.com/l4rp7/vexil-evo) — Empirical hypothesis-search and active falsification stdio MCP companion server for Vexil covering chemistry, biology, and non-closed-form domains with 7 tools, K-Oracle RPNs, MAP-Elites, and SHA-256 evidence receipts explicitly tagged non-formal. MIT.
 - [ViralForge](https://github.com/fendouai/ViralForge) — Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) — Agent skill and MCP server for X data workflows.
 
