@@ -283,6 +283,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Kaeso](https://github.com/logicplanes/kaeso) — Self-hosted AI gateway with request logs that record cost and timing.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM observability. Traces, evals, prompt management.
 - [LangSmith](https://smith.langchain.com/) — LangChain's debugging and monitoring platform.
+- [LangWatch](https://github.com/langwatch/langwatch) — Open-source platform to trace, evaluate and test LLM apps and agents, with agent simulations and prompt management.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — Records a coding-agent run below the harness and replays it offline byte-for-byte, or forks it from a checkpoint onto another model.
 - [traceroot](https://github.com/traceroot-ai/traceroot) — Open-source platform that traces agent runs, checks production traces with LLM-judge detectors, and groups repeated failures into signals.
 
