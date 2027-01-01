@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 325,
+  "entry_count": 326,
   "removed_count": 7,
   "categories": [
     {
@@ -2520,6 +2520,15 @@
       "category": "Agent Infrastructure",
       "subcategory": "Sandboxing & Execution",
       "added": "2026-10-18"
+    },
+    {
+      "name": "TestMu Embody",
+      "url": "https://github.com/LambdaTest/embody",
+      "description": "Hosted MCP server that leases Macs, Linux VMs, simulators, emulators, and real phones to AI agents.",
+      "description_markdown": "Hosted MCP server that leases Macs, Linux VMs, simulators, emulators, and real phones to AI agents.",
+      "category": "Agent Infrastructure",
+      "subcategory": "Sandboxing & Execution",
+      "added": "2027-01-01"
     },
     {
       "name": "agent-qa",
