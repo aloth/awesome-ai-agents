@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 323,
+  "entry_count": 324,
   "removed_count": 7,
   "categories": [
     {
@@ -1014,6 +1014,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Code Agents",
       "added": "2026-07-05"
+    },
+    {
+      "name": "Reformed Agent",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "description": "MIT-licensed Rust coding agent with CLI, Ratatui TUI, Tauri v2 desktop app, MCP, ACP and chat gateway.",
+      "description_markdown": "MIT-licensed Rust coding agent with CLI, Ratatui TUI, Tauri v2 desktop app, MCP, ACP and chat gateway.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Code Agents",
+      "added": "2027-01-01"
     },
     {
       "name": "SWE-agent",
