@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 324,
+  "entry_count": 325,
   "removed_count": 7,
   "categories": [
     {
@@ -1143,6 +1143,15 @@
       "category": "Frameworks & Libraries",
       "subcategory": "Personal AI Agents",
       "added": "2026-06-07"
+    },
+    {
+      "name": "Taskuary",
+      "url": "https://github.com/ldbumble/taskuary",
+      "description": "Local-first workspace where agents turn email, chats, and tickets into tasks, investigate requests, and draft replies for review.",
+      "description_markdown": "Local-first workspace where agents turn email, chats, and tickets into tasks, investigate requests, and draft replies for review.",
+      "category": "Frameworks & Libraries",
+      "subcategory": "Personal AI Agents",
+      "added": "2027-01-01"
     },
     {
       "name": "Trustclaw",
