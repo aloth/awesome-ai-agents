@@ -206,6 +206,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 
 ### Agent Skills & Tools
 - [9RouterX](https://github.com/yanstd888/9routerx) — Single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard and OpenAI/Anthropic-compatible routing across 416 provider entries. MIT.
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) — Unified OpenAI- and Anthropic-compatible multi-modal AI API gateway (304 live models across 40 providers: LLMs, video, image, TTS, music, STT, embeddings, rerank) with a remote OAuth 2.1 Streamable HTTP MCP server (`https://veselo.ai/mcp`) and zero-dependency MIT SDKs (TS, Python, Go, PHP).
 - [a7S Builder](https://github.com/A7s-AI/a7s-builder) — Wish-driven, agent-native SaaS starter and `START.md` playbook enabling coding agents to build and deploy full-stack AI products on Cloudflare Workers. MIT.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Addy Osmani's production-grade engineering skills for coding agents, mapped to the development lifecycle through 9 slash commands (`/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`). Skills also auto-activate by task; installs into 70+ agents via the open skills CLI. MIT.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Multi-market quantitative stock screener CLI and 14-tool read-only MCP server with no-lookahead walk-forward / T+N pattern verification. Apache-2.0.
