@@ -128,6 +128,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) — Prime Intellect's self-improving RLM agent for coding workflows and long-horizon autonomous tasks. MIT.
 - [Proliferate](https://proliferate.com/) — Open-source local and cloud agent IDE with parallel workspaces, subagents, plugins, and MCP.
 - [Qwen Code](https://github.com/QwenLM/qwen-code) — Alibaba's open-source terminal-native AI coding agent. Powered by Qwen models with MCP support, 25K+ stars, and Apache-2.0 license.
+- [Reformed Agent](https://github.com/yungSNAT/reformed-agent) — MIT-licensed Rust coding agent with CLI, Ratatui TUI, Tauri v2 desktop app, MCP, ACP and chat gateway.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) — Princeton's software engineering agent.
 - [Windsurf](https://windsurf.com/) — AI-native IDE by Codeium with agentic Cascade flows.
 - [ZCode](https://github.com/zai-org/ZCode) — Z.ai's open-source AI coding workspace with desktop, browser, and terminal (TUI) interfaces around one agent CLI and runtime. Apache-2.0.
