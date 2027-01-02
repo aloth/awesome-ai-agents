@@ -323,6 +323,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 ## Evaluation & Testing
 
 - [agent-qa](https://github.com/vostride/agent-qa) — Self-improving QA agent for natural-language web/mobile regression tests with memory, MCP, and skills.
+- [Agent Sandbox Benchmarks](https://agentsandboxbenchmarks.com) — Cost, speed, and reliability benchmarks across 30 AI agent sandbox providers, measured by cost per completed agent task.
 - [AgentBench](https://github.com/THUDM/AgentBench) — Tsinghua's multi-dimensional agent benchmark.
 - [AgentBoard](https://github.com/hkust-nlp/AgentBoard) — Multi-round agent evaluation platform.
 - [agentest](https://github.com/srpadmanabhuni/agentest) — pytest plugin for AI agents that checks recorded traces and tool calls offline with fixed rules, with no LLM judge.
