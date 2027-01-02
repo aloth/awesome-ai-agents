@@ -199,6 +199,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) — The fast, Pythonic way to build MCP servers and clients. The standard framework underlying much of the official Python MCP SDK, with auth, deployment, and testing tooling built in.
 - [Git-Native Agent Protocol (GNAP)](https://github.com/farol-team/gnap) — Serverless protocol for coordinating AI agent teams via 4 JSON files in a shared git repo (agents, tasks, runs, messages). No database, no vendor lock-in — any agent that can git push can participate. MIT.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — GitHub's official MCP server for AI agents.
+- [iShine B2B MCP](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) — Hosted MCP server for B2B sourcing of home-use IPL and LED light-therapy devices, with keyless catalogue tools and key-issued quoting tools.
 - [mcpfs](https://github.com/openai/mcpfs) — OpenAI's Rust developer demo mounting MCP servers as a read-only Linux FUSE or virtio-fs filesystem with shell-runnable tools. Apache-2.0.
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — Anthropic's standard for connecting AI to tools and data.
 - [OpenAI Function Calling](https://platform.openai.com/docs/guides/function-calling) — De facto standard for LLM tool use.
