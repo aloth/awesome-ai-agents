@@ -12,7 +12,7 @@
     "previous_urls": "Earlier links of the same entry, for projects that moved or were renamed.",
     "removed_entries": "Entries that were on the list and were taken off, with the dates they were added and removed."
   },
-  "entry_count": 326,
+  "entry_count": 327,
   "removed_count": 7,
   "categories": [
     {
@@ -1395,6 +1395,15 @@
       "category": "Platforms & Low-Code",
       "subcategory": null,
       "added": "2026-10-30"
+    },
+    {
+      "name": "Lodge",
+      "url": "https://github.com/lodge-data/lodge",
+      "description": "Open-source platform where people and AI agents build apps and take approved actions on shared business data.",
+      "description_markdown": "Open-source platform where people and AI agents build apps and take approved actions on shared business data.",
+      "category": "Platforms & Low-Code",
+      "subcategory": null,
+      "added": "2027-01-02"
     },
     {
       "name": "Manor AI",
