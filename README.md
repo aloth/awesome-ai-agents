@@ -156,6 +156,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools team's MCP server and CLI that lets coding agents (Claude Code, Cursor, Copilot, Antigravity) drive and inspect a live Chrome: performance traces with actionable insights, network and console inspection with source-mapped stack traces, screenshots, and Puppeteer-backed automation that waits for action results. Usage statistics are on by default (`--no-usage-statistics` to opt out). Apache-2.0.
 - [Moli](https://github.com/lexmount/moli) — Production-ready headless browser for AI agents, built in Rust. On-demand layout and rendering keep a full browser runtime at a light resource footprint; drive it via CLI, CDP, WebDriver Classic, or WebDriver BiDi on Linux, macOS, and Windows. Apache-2.0.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Microsoft's MCP server for browser automation with Playwright.
+- [Saffron Browser](https://saffronbrowser.com) — Hosted browser automation and capture API over HTTPS and MCP with structured outputs, visual captures, and offline-verifiable Ed25519 execution receipts.
 - [Stagehand](https://github.com/browserbase/stagehand) — AI-powered browser automation framework by Browserbase.
 
 ### Research Agents
