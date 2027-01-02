@@ -392,6 +392,7 @@ AI Agents are autonomous systems that use LLMs to reason, plan, and take actions
 
 ## Tutorials & Courses
 
+- [Agent framework recovery exercise](https://agentparts.dev/guides/agent-frameworks/) — Restart a paused agent and repeat an approval to check whether it sends a mock ticket reply twice.
 - [agent-rules-books](https://github.com/ciembor/agent-rules-books) — AGENTS.md rules and skills for AI coding agents (Codex, Cursor, Claude Code) inspired by Clean Code, Refactoring, DDD, Clean Architecture, and DDIA.
 - [DeepLearning.AI: A2A Protocol](https://www.deeplearning.ai/short-courses/a2a-the-agent2agent-protocol/) — Short course on Google's Agent2Agent protocol.
 - [DeepLearning.AI: Building Agentic RAG](https://www.deeplearning.ai/) — Andrew Ng's course on agentic RAG patterns.
